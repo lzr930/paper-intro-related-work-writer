@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "paragraph_lines": 42,
+    "filler_phrases": 2,
+    "cited_lines": 39,
+    "uncited_lines": 3,
+    "groups": 0,
+    "gap_locators": 0,
+    "contribution_locators": 0,
+    "audit_checks": 0,
+    "verbatim_titles": 39,
+    "label": "baseline (regex-only)"
+  },
+  "delivered": {
+    "paragraph_lines": 51,
+    "filler_phrases": 0,
+    "cited_lines": 39,
+    "uncited_lines": 6,
+    "groups": 4,
+    "gap_locators": 3,
+    "contribution_locators": 6,
+    "audit_checks": 20,
+    "verbatim_titles": null,
+    "label": "delivered (skill)"
+  }
+}

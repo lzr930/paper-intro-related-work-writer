@@ -1,0 +1,1867 @@
+[
+  {
+    "id": "rec-0001",
+    "source_index": 0,
+    "source_format": "bibtex",
+    "raw_key": "anon1922",
+    "type": "article",
+    "title": "BENZALACETOPHENONE",
+    "authors": [],
+    "year": 1922,
+    "container": "Organic Syntheses",
+    "volume": "2",
+    "issue": "",
+    "pages": "1",
+    "doi": "10.15227/orgsyn.002.0001",
+    "url": "",
+    "publisher": "Organic Syntheses",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{anon1922}",
+    "missing": [
+      "authors"
+    ],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.15227/orgsyn.002.0001"
+    ],
+    "canonical": "rec-0001",
+    "merged_id": "rec-0001"
+  },
+  {
+    "id": "rec-0002",
+    "source_index": 1,
+    "source_format": "bibtex",
+    "raw_key": "martnez2022",
+    "type": "article",
+    "title": "Green Chemistry Metrics, A Review",
+    "authors": [
+      {
+        "family": "Martínez",
+        "given": "Joel"
+      },
+      {
+        "family": "Cortés",
+        "given": "J. Francisco"
+      },
+      {
+        "family": "Miranda",
+        "given": "René"
+      }
+    ],
+    "year": 2022,
+    "container": "Processes",
+    "volume": "10",
+    "issue": "7",
+    "pages": "1274",
+    "doi": "10.3390/pr10071274",
+    "url": "",
+    "publisher": "MDPI AG",
+    "abstract": "Attending both the United Nations Decade of Education for Sustainable Development (2005-2014) and the United Nations 2030 Agenda for Sustainable Development, this review is presented, bearing in mind that green chemistry is essential to contribute to sustainability. This work has compiled all the information relating to green chemistry metrics, so that stakeholders can select an appropriate model, under the Green Chemistry Protocol, to evaluate how much green is a process. The review was organized considering the following convenient sections: the mass valuation, the recognition of the human health and environmental impact, metrics using computational programs (software and spreadsheets), and finally global metrics. This review was developed by consulting the principal databases, since the appearance of the first green chemistry textbook in 1998. A massive number of references were attained involving the keywords proposed below, with six languages observed, highlighted by the English language. It is important to emphasize that the 12 Principles of Green Chemistry are conceptual and offer little quantitative information. In addition, almost all the reported metric green propositions do not consider the 12 principles and few papers offer how to obtain an appropriate evaluation about the greenness of a research. In this sense, it is convenient to note that only in the Spanish literature are there two metrics that consider all the principles. Finally, to our knowledge, and after a deep search in the literature, it is the first review that covers the different features of green chemistry: mass, environment/human health. and in some cases, the use of computational programs.",
+    "language": "en",
+    "raw": "@article{martnez2022}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.3390/pr10071274"
+    ],
+    "canonical": "rec-0002",
+    "merged_id": "rec-0002"
+  },
+  {
+    "id": "rec-0003",
+    "source_index": 2,
+    "source_format": "bibtex",
+    "raw_key": "anastas1998",
+    "type": "article",
+    "title": "Green Chemistry: Theory and Practice",
+    "authors": [
+      {
+        "family": "Anastas",
+        "given": "P. T."
+      },
+      {
+        "family": "Warner",
+        "given": "J. C."
+      }
+    ],
+    "year": 1998,
+    "container": "New York",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "publisher": "",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{anastas1998}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [],
+    "canonical": "rec-0003",
+    "merged_id": "rec-0003"
+  },
+  {
+    "id": "rec-0004",
+    "source_index": 3,
+    "source_format": "bibtex",
+    "raw_key": "plutschack2017",
+    "type": "article",
+    "title": "The Hitchhiker’s Guide to Flow Chemistry",
+    "authors": [
+      {
+        "family": "Plutschack",
+        "given": "Matthew B."
+      },
+      {
+        "family": "Pieber",
+        "given": "Bartholomäus"
+      },
+      {
+        "family": "Gilmore",
+        "given": "Kerry"
+      },
+      {
+        "family": "Seeberger",
+        "given": "Peter H."
+      }
+    ],
+    "year": 2017,
+    "container": "Chemical Reviews",
+    "volume": "117",
+    "issue": "18",
+    "pages": "11796-11893",
+    "doi": "10.1021/acs.chemrev.7b00183",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{plutschack2017}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/acs.chemrev.7b00183"
+    ],
+    "canonical": "rec-0004",
+    "merged_id": "rec-0004"
+  },
+  {
+    "id": "rec-0005",
+    "source_index": 4,
+    "source_format": "bibtex",
+    "raw_key": "constable2002",
+    "type": "article",
+    "title": "Metrics to ‘green’ chemistry-which are the best?",
+    "authors": [
+      {
+        "family": "Constable",
+        "given": "David J. C."
+      },
+      {
+        "family": "Curzons",
+        "given": "Alan D."
+      },
+      {
+        "family": "Cunningham",
+        "given": "Virginia L."
+      }
+    ],
+    "year": 2002,
+    "container": "Green Chem.",
+    "volume": "4",
+    "issue": "6",
+    "pages": "521-527",
+    "doi": "10.1039/b206169b",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{constable2002}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/b206169b"
+    ],
+    "canonical": "rec-0005",
+    "merged_id": "rec-0005"
+  },
+  {
+    "id": "rec-0006",
+    "source_index": 5,
+    "source_format": "bibtex",
+    "raw_key": "trost1991",
+    "type": "article",
+    "title": "The Atom Economy-A Search for Synthetic Efficiency",
+    "authors": [
+      {
+        "family": "Trost",
+        "given": "BM"
+      }
+    ],
+    "year": 1991,
+    "container": "Science",
+    "volume": "254",
+    "issue": "5037",
+    "pages": "1471-1477",
+    "doi": "10.1126/science.1962206",
+    "url": "",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "abstract": "Efficient synthetic methods required to assemble complex molecular arrays include reactions that are both selective (chemo-, regio-, diastereo-, and enantio-) and economical in atom count (maximum number of atoms of reactants appearing in the products). Methods that involve simply combining two or more building blocks with any other reactant needed only catalytically constitute the highest degree of atom economy. Transition metal-catalyzed methods that are both selective and economical for formation of cyclic structures, of great interest for biological purposes, represent an important starting point for this long-term goal. The limited availability of raw materials, combined with environmental concerns, require the highlighting of these goals.",
+    "language": "en",
+    "raw": "@article{trost1991}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1126/science.1962206"
+    ],
+    "canonical": "rec-0006",
+    "merged_id": "rec-0006"
+  },
+  {
+    "id": "rec-0007",
+    "source_index": 6,
+    "source_format": "bibtex",
+    "raw_key": "smith2014",
+    "type": "article",
+    "title": "Deep Eutectic Solvents (DESs) and Their Applications",
+    "authors": [
+      {
+        "family": "Smith",
+        "given": "Emma L."
+      },
+      {
+        "family": "Abbott",
+        "given": "Andrew P."
+      },
+      {
+        "family": "Ryder",
+        "given": "Karl S."
+      }
+    ],
+    "year": 2014,
+    "container": "Chemical Reviews",
+    "volume": "114",
+    "issue": "21",
+    "pages": "11060-11082",
+    "doi": "10.1021/cr300162p",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{smith2014}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/cr300162p"
+    ],
+    "canonical": "rec-0007",
+    "merged_id": "rec-0007"
+  },
+  {
+    "id": "rec-0008",
+    "source_index": 7,
+    "source_format": "bibtex",
+    "raw_key": "hessel2005",
+    "type": "article",
+    "title": "Micromixers-a review on passive and active mixing principles",
+    "authors": [
+      {
+        "family": "Hessel",
+        "given": "Volker"
+      },
+      {
+        "family": "Löwe",
+        "given": "Holger"
+      },
+      {
+        "family": "Schönfeld",
+        "given": "Friedhelm"
+      }
+    ],
+    "year": 2005,
+    "container": "Chemical Engineering Science",
+    "volume": "60",
+    "issue": "8-9",
+    "pages": "2479-2501",
+    "doi": "10.1016/j.ces.2004.11.033",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{hessel2005}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.ces.2004.11.033"
+    ],
+    "canonical": "rec-0008",
+    "merged_id": "rec-0008"
+  },
+  {
+    "id": "rec-0009",
+    "source_index": 8,
+    "source_format": "bibtex",
+    "raw_key": "welton1999",
+    "type": "article",
+    "title": "Room-Temperature Ionic Liquids. Solvents for Synthesis and Catalysis",
+    "authors": [
+      {
+        "family": "Welton",
+        "given": "Thomas"
+      }
+    ],
+    "year": 1999,
+    "container": "Chemical Reviews",
+    "volume": "99",
+    "issue": "8",
+    "pages": "2071-2084",
+    "doi": "10.1021/cr980032t",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{welton1999}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/cr980032t"
+    ],
+    "canonical": "rec-0009",
+    "merged_id": "rec-0009"
+  },
+  {
+    "id": "rec-0010",
+    "source_index": 9,
+    "source_format": "bibtex",
+    "raw_key": "mulugeta2022",
+    "type": "article",
+    "title": "A Review of Synthesis Methods of Chalcones, Flavonoids, and Coumarins",
+    "authors": [
+      {
+        "family": "Mulugeta",
+        "given": "Dinka"
+      }
+    ],
+    "year": 2022,
+    "container": "Science Journal of Chemistry",
+    "volume": "10",
+    "issue": "2",
+    "pages": "41-52",
+    "doi": "10.11648/j.sjc.20221002.12",
+    "url": "",
+    "publisher": "Science Publishing Group",
+    "abstract": "Chalcones are the primary building blocks for flavonoids and isoflavonoids production. Chalcones are a three-carbon, -unsaturated carbonyl system. Chalcones form when an aromatic aldehyde reacts with acetophenones in the presence of a catalyst. For the synthesis of these molecules, a variety of methods and approaches have been reported. The Aldol condensation and Claisen-Schmidt condensation reactions are the most commonly referenced synthetic protocols in the literature, but the Suzuki reaction, Witting reaction, and Photo-Fries rearrangement have also been employed as synthetic procedures within the chalcone framework. SOCl 2 natural phosphate, lithium nitrate, amino grafted zeolites, zinc oxide, water, K 2 CO 3 , PEG400, silica sulfuric acid, ZrCl 4 , and ionic liquid are among the most commonly used catalysts in the synthesis of the chalcone framework.",
+    "language": "en",
+    "raw": "@article{mulugeta2022}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.11648/j.sjc.20221002.12"
+    ],
+    "canonical": "rec-0010",
+    "merged_id": "rec-0010"
+  },
+  {
+    "id": "rec-0011",
+    "source_index": 10,
+    "source_format": "bibtex",
+    "raw_key": "cheenpracha2006",
+    "type": "article",
+    "title": "Anti-HIV-1 protease activity of compounds from Boesenbergia pandurata",
+    "authors": [
+      {
+        "family": "Cheenpracha",
+        "given": "Sarot"
+      },
+      {
+        "family": "Karalai",
+        "given": "Chatchanok"
+      },
+      {
+        "family": "Ponglimanont",
+        "given": "Chanita"
+      },
+      {
+        "family": "Subhadhirasakul",
+        "given": "Sanan"
+      },
+      {
+        "family": "Tewtrakul",
+        "given": "Supinya"
+      }
+    ],
+    "year": 2006,
+    "container": "Bioorganic & Medicinal Chemistry",
+    "volume": "14",
+    "issue": "6",
+    "pages": "1710-1714",
+    "doi": "10.1016/j.bmc.2005.10.019",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{cheenpracha2006}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.bmc.2005.10.019"
+    ],
+    "canonical": "rec-0011",
+    "merged_id": "rec-0011"
+  },
+  {
+    "id": "rec-0012",
+    "source_index": 11,
+    "source_format": "bibtex",
+    "raw_key": "sheldon2017",
+    "type": "article",
+    "title": "The E factor 25 years on: the rise of green chemistry and sustainability",
+    "authors": [
+      {
+        "family": "Sheldon",
+        "given": "Roger A."
+      }
+    ],
+    "year": 2017,
+    "container": "Green Chemistry",
+    "volume": "19",
+    "issue": "1",
+    "pages": "18-43",
+    "doi": "10.1039/c6gc02157c",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "The global impact of green chemistry and sustainability and the pivotal role of the E factor concept, over the last twenty five years, is reviewed.",
+    "language": "en",
+    "raw": "@article{sheldon2017}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/c6gc02157c"
+    ],
+    "canonical": "rec-0012",
+    "merged_id": "rec-0012"
+  },
+  {
+    "id": "rec-0013",
+    "source_index": 12,
+    "source_format": "bibtex",
+    "raw_key": "sheldon2017a",
+    "type": "article",
+    "title": "Metrics of Green Chemistry and Sustainability: Past, Present, and Future",
+    "authors": [
+      {
+        "family": "Sheldon",
+        "given": "Roger A."
+      }
+    ],
+    "year": 2017,
+    "container": "ACS Sustainable Chemistry & Engineering",
+    "volume": "6",
+    "issue": "1",
+    "pages": "32-48",
+    "doi": "10.1021/acssuschemeng.7b03505",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{sheldon2017a}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/acssuschemeng.7b03505"
+    ],
+    "canonical": "rec-0013",
+    "merged_id": "rec-0013"
+  },
+  {
+    "id": "rec-0014",
+    "source_index": 13,
+    "source_format": "bibtex",
+    "raw_key": "yadav2020",
+    "type": "article",
+    "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+    "authors": [
+      {
+        "family": "Yadav",
+        "given": "Ganapati D."
+      },
+      {
+        "family": "Wagh",
+        "given": "Dipti P."
+      }
+    ],
+    "year": 2020,
+    "container": "ChemistrySelect",
+    "volume": "5",
+    "issue": "29",
+    "pages": "9059-9085",
+    "doi": "10.1002/slct.202001737",
+    "url": "",
+    "publisher": "Wiley",
+    "abstract": "Abstract Claisen‐Schmidt condensation have historical significance for over140 years and the scope was expanded due to the realization that chalcones so synthesized possess biological activity. The principles of green chemistry with emphasis on use of different solid catalysts with proper distribution of active centers such as acid, base, acid‐base, organo‐ were used along with solvent‐less systems. Among solid bases layered double hydroxides (LDH)/hydrotalcites are the most common. The limitations of solid bases are overcome by solid acids and superacids. A number of metal oxide supports are used. MOFs are increasingly being used. Complex organo‐catalysts are employed for getting excellent regio‐selectivity. In certain metal oxides, both acidic and basic sites co‐exist on the pore surface of catalyst which offer superior results. Synergism of solid catalysis using microwaves and ultrasound to intensify rates and selectivity is in vogue.Controlled pore structure and distribution of active catalytic centers, whether mono‐, bi‐ or tri‐functional catalysts, will give better green and smart processes. The review gives a critical analysis of the area and presents future directions for research.",
+    "language": "en",
+    "raw": "@article{yadav2020}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1002/slct.202001737"
+    ],
+    "canonical": "rec-0014",
+    "merged_id": "rec-0014"
+  },
+  {
+    "id": "rec-0015",
+    "source_index": 14,
+    "source_format": "bibtex",
+    "raw_key": "calvino2006",
+    "type": "article",
+    "title": "Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones",
+    "authors": [
+      {
+        "family": "Calvino",
+        "given": "V."
+      },
+      {
+        "family": "Picallo",
+        "given": "M."
+      },
+      {
+        "family": "López-Peinado",
+        "given": "A.J."
+      },
+      {
+        "family": "Martín-Aranda",
+        "given": "R.M."
+      },
+      {
+        "family": "Durán-Valle",
+        "given": "C.J."
+      }
+    ],
+    "year": 2006,
+    "container": "Applied Surface Science",
+    "volume": "252",
+    "issue": "17",
+    "pages": "6071-6074",
+    "doi": "10.1016/j.apsusc.2005.11.006",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{calvino2006}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [
+      "rec-0015",
+      "rec-0041"
+    ],
+    "identifiers": [
+      "10.1016/j.apsusc.2005.11.006",
+      "10.26434/chemrxiv-2005-calvino"
+    ],
+    "canonical": "rec-0015",
+    "filled_from_duplicates": [],
+    "merged_id": "rec-0015"
+  },
+  {
+    "id": "rec-0016",
+    "source_index": 15,
+    "source_format": "bibtex",
+    "raw_key": "romagnoli2008",
+    "type": "article",
+    "title": "Design, synthesis, and biological evaluation of thiophene analogues of chalcones",
+    "authors": [
+      {
+        "family": "Romagnoli",
+        "given": "Romeo"
+      },
+      {
+        "family": "Baraldi",
+        "given": "Pier Giovanni"
+      },
+      {
+        "family": "Carrion",
+        "given": "Maria Dora"
+      },
+      {
+        "family": "Cara",
+        "given": "Carlota Lopez"
+      },
+      {
+        "family": "Cruz-Lopez",
+        "given": "Olga"
+      },
+      {
+        "family": "Preti",
+        "given": "Delia"
+      },
+      {
+        "family": "Tolomeo",
+        "given": "Manlio"
+      },
+      {
+        "family": "Grimaudo",
+        "given": "Stefania"
+      },
+      {
+        "family": "Cristina",
+        "given": "Antonella Di"
+      },
+      {
+        "family": "Zonta",
+        "given": "Nicola"
+      },
+      {
+        "family": "Balzarini",
+        "given": "Jan"
+      },
+      {
+        "family": "Brancale",
+        "given": "Andrea"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Taradas"
+      },
+      {
+        "family": "Hamel",
+        "given": "Ernest"
+      }
+    ],
+    "year": 2008,
+    "container": "Bioorganic & Medicinal Chemistry",
+    "volume": "16",
+    "issue": "10",
+    "pages": "5367-5376",
+    "doi": "10.1016/j.bmc.2008.04.026",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{romagnoli2008}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.bmc.2008.04.026"
+    ],
+    "canonical": "rec-0016",
+    "merged_id": "rec-0016"
+  },
+  {
+    "id": "rec-0017",
+    "source_index": 16,
+    "source_format": "bibtex",
+    "raw_key": "mcelroy2015",
+    "type": "article",
+    "title": "Towards a holistic approach to metrics for the 21st century pharmaceutical industry",
+    "authors": [
+      {
+        "family": "McElroy",
+        "given": "C. Robert"
+      },
+      {
+        "family": "Constantinou",
+        "given": "Andri"
+      },
+      {
+        "family": "Jones",
+        "given": "Leonie C."
+      },
+      {
+        "family": "Summerton",
+        "given": "Louise"
+      },
+      {
+        "family": "Clark",
+        "given": "James H."
+      }
+    ],
+    "year": 2015,
+    "container": "Green Chemistry",
+    "volume": "17",
+    "issue": "5",
+    "pages": "3111-3121",
+    "doi": "10.1039/c5gc00340g",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "A unified metrics toolkit has been developed to evaluate sustainability of reactions, encompassing a comprehensive and holistic range of criteria for measuring how green a reaction is, covering quantitative and qualitative criteria both upstream and downstream of the reaction itself.",
+    "language": "en",
+    "raw": "@article{mcelroy2015}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/c5gc00340g"
+    ],
+    "canonical": "rec-0017",
+    "merged_id": "rec-0017"
+  },
+  {
+    "id": "rec-0018",
+    "source_index": 17,
+    "source_format": "bibtex",
+    "raw_key": "turani2024",
+    "type": "article",
+    "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+    "authors": [
+      {
+        "family": "Turani",
+        "given": "Ornella"
+      },
+      {
+        "family": "Castro",
+        "given": "M. Julia"
+      },
+      {
+        "family": "Vazzana",
+        "given": "Juliana"
+      },
+      {
+        "family": "Mendioroz",
+        "given": "Pamela"
+      },
+      {
+        "family": "Volpe",
+        "given": "María A."
+      },
+      {
+        "family": "Gerbino",
+        "given": "Darío C."
+      },
+      {
+        "family": "Bouzat",
+        "given": "Cecilia"
+      }
+    ],
+    "year": 2024,
+    "container": "ChemMedChem",
+    "volume": "19",
+    "issue": "13",
+    "pages": "",
+    "doi": "10.1002/cmdc.202400071",
+    "url": "",
+    "publisher": "Wiley",
+    "abstract": "Abstract There is currently an urgent need for new anthelmintic agents due to increasing resistance to the limited available drugs. The chalcone scaffold is a privileged structure for developing new drugs and has been shown to exhibit potential antiparasitic properties. We synthesized a series of chalcones via Claisen‐Schmidt condensation, introducing a novel recoverable catalyst derived from biochar obtained from the pyrolysis of tree pruning waste. Employing microwave irradiation and a green solvent, this approach demonstrated significantly reduced reaction times and excellent compatibility with various functional groups. The result was the generation of a library of functionalized chalcones, exhibiting exclusive ( E )‐selectivity and high to excellent yields. The chalcone derivatives were evaluated on the free‐living nematode Caenorhabditis elegans . The chalcone scaffold, along with two derivatives incorporating a methoxy substituent in either ring, caused a concentration‐dependent decrease of worm motility, revealing potent anthelmintic activity and spastic paralysis not mediated by the nematode levamisole‐sensitive nicotinic receptor. The combination of both methoxy groups in the chalcone scaffold resulted in a less potent compound causing worm hypermotility at the short term, indicating a distinct molecular mechanism. Through the identification of promising drug candidates, this work addresses the demand for new anthelmintic drugs while promoting sustainable chemistry.",
+    "language": "en",
+    "raw": "@article{turani2024}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1002/cmdc.202400071"
+    ],
+    "canonical": "rec-0018",
+    "merged_id": "rec-0018"
+  },
+  {
+    "id": "rec-0019",
+    "source_index": 18,
+    "source_format": "bibtex",
+    "raw_key": "adhi2024",
+    "type": "article",
+    "title": "Comparative studies on thermal, microwave‐assisted, and ultrasound‐promoted preparations",
+    "authors": [
+      {
+        "family": "Adhi",
+        "given": "T. P."
+      },
+      {
+        "family": "Aqsha",
+        "given": "A."
+      },
+      {
+        "family": "Indarto",
+        "given": "A."
+      }
+    ],
+    "year": 2024,
+    "container": "Green chemical synthesis with microwaves and ultrasound",
+    "volume": "",
+    "issue": "",
+    "pages": "337-380",
+    "doi": "",
+    "url": "",
+    "publisher": "",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{adhi2024}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [],
+    "canonical": "rec-0019",
+    "merged_id": "rec-0019"
+  },
+  {
+    "id": "rec-0020",
+    "source_index": 19,
+    "source_format": "bibtex",
+    "raw_key": "enoki2007",
+    "type": "article",
+    "title": "Antidiabetic Activities of Chalcones Isolated from a Japanese Herb, Angelica keiskei",
+    "authors": [
+      {
+        "family": "Enoki",
+        "given": "Tatsuji"
+      },
+      {
+        "family": "Ohnogi",
+        "given": "Hiromu"
+      },
+      {
+        "family": "Nagamine",
+        "given": "Kinuko"
+      },
+      {
+        "family": "Kudo",
+        "given": "Yoko"
+      },
+      {
+        "family": "Sugiyama",
+        "given": "Katsumi"
+      },
+      {
+        "family": "Tanabe",
+        "given": "Masashige"
+      },
+      {
+        "family": "Kobayashi",
+        "given": "Eiji"
+      },
+      {
+        "family": "Sagawa",
+        "given": "Hiroaki"
+      },
+      {
+        "family": "Kato",
+        "given": "Ikunoshin"
+      }
+    ],
+    "year": 2007,
+    "container": "Journal of Agricultural and Food Chemistry",
+    "volume": "55",
+    "issue": "15",
+    "pages": "6013-6017",
+    "doi": "10.1021/jf070720q",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{enoki2007}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/jf070720q"
+    ],
+    "canonical": "rec-0020",
+    "merged_id": "rec-0020"
+  },
+  {
+    "id": "rec-0021",
+    "source_index": 20,
+    "source_format": "bibtex",
+    "raw_key": "dotta2025",
+    "type": "article",
+    "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+    "authors": [
+      {
+        "family": "Dotta",
+        "given": "Davide"
+      },
+      {
+        "family": "Gastaldi",
+        "given": "Matteo"
+      },
+      {
+        "family": "Fin",
+        "given": "Andrea"
+      },
+      {
+        "family": "Barbero",
+        "given": "Nadia"
+      },
+      {
+        "family": "Barolo",
+        "given": "Claudia"
+      },
+      {
+        "family": "Cardano",
+        "given": "Francesca"
+      },
+      {
+        "family": "Rossi",
+        "given": "Federica"
+      },
+      {
+        "family": "Brunelli",
+        "given": "Francesca"
+      },
+      {
+        "family": "Viscardi",
+        "given": "Guido"
+      },
+      {
+        "family": "Tron",
+        "given": "Gian Cesare"
+      },
+      {
+        "family": "Quagliotto",
+        "given": "Pierluigi"
+      }
+    ],
+    "year": 2025,
+    "container": "The Journal of Organic Chemistry",
+    "volume": "90",
+    "issue": "8",
+    "pages": "2915-2926",
+    "doi": "10.1021/acs.joc.4c02616",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{dotta2025}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/acs.joc.4c02616"
+    ],
+    "canonical": "rec-0021",
+    "merged_id": "rec-0021"
+  },
+  {
+    "id": "rec-0022",
+    "source_index": 21,
+    "source_format": "bibtex",
+    "raw_key": "chimenti2010",
+    "type": "article",
+    "title": "A new series of flavones, thioflavones, and flavanones as selective monoamine oxidase-B inhibitors",
+    "authors": [
+      {
+        "family": "Chimenti",
+        "given": "Franco"
+      },
+      {
+        "family": "Fioravanti",
+        "given": "Rossella"
+      },
+      {
+        "family": "Bolasco",
+        "given": "Adriana"
+      },
+      {
+        "family": "Chimenti",
+        "given": "Paola"
+      },
+      {
+        "family": "Secci",
+        "given": "Daniela"
+      },
+      {
+        "family": "Rossi",
+        "given": "Francesca"
+      },
+      {
+        "family": "Yáñez",
+        "given": "Matilde"
+      },
+      {
+        "family": "Orallo",
+        "given": "Francisco"
+      },
+      {
+        "family": "Ortuso",
+        "given": "Francesco"
+      },
+      {
+        "family": "Alcaro",
+        "given": "Stefano"
+      },
+      {
+        "family": "Cirilli",
+        "given": "Roberto"
+      },
+      {
+        "family": "Ferretti",
+        "given": "Rosella"
+      },
+      {
+        "family": "Sanna",
+        "given": "M. Luisa"
+      }
+    ],
+    "year": 2010,
+    "container": "Bioorganic & Medicinal Chemistry",
+    "volume": "18",
+    "issue": "3",
+    "pages": "1273-1279",
+    "doi": "10.1016/j.bmc.2009.12.029",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{chimenti2010}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.bmc.2009.12.029"
+    ],
+    "canonical": "rec-0022",
+    "merged_id": "rec-0022"
+  },
+  {
+    "id": "rec-0023",
+    "source_index": 22,
+    "source_format": "bibtex",
+    "raw_key": "sashidhara2010",
+    "type": "article",
+    "title": "Synthesis and in vitro evaluation of novel coumarin-chalcone hybrids as potential anticancer agents",
+    "authors": [
+      {
+        "family": "Sashidhara",
+        "given": "Koneni V."
+      },
+      {
+        "family": "Kumar",
+        "given": "Abdhesh"
+      },
+      {
+        "family": "Kumar",
+        "given": "Manoj"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Jayanta"
+      },
+      {
+        "family": "Sinha",
+        "given": "Sudhir"
+      }
+    ],
+    "year": 2010,
+    "container": "Bioorganic & Medicinal Chemistry Letters",
+    "volume": "20",
+    "issue": "24",
+    "pages": "7205-7211",
+    "doi": "10.1016/j.bmcl.2010.10.116",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{sashidhara2010}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.bmcl.2010.10.116"
+    ],
+    "canonical": "rec-0023",
+    "merged_id": "rec-0023"
+  },
+  {
+    "id": "rec-0024",
+    "source_index": 23,
+    "source_format": "bibtex",
+    "raw_key": "adnan2020",
+    "type": "article",
+    "title": "Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach",
+    "authors": [
+      {
+        "family": "Adnan",
+        "given": "Duha"
+      },
+      {
+        "family": "Singh",
+        "given": "Bijender"
+      },
+      {
+        "family": "Mehta",
+        "given": "Surinder Kumar"
+      },
+      {
+        "family": "Kumar",
+        "given": "Vinod"
+      },
+      {
+        "family": "Kataria",
+        "given": "Ramesh"
+      }
+    ],
+    "year": 2020,
+    "container": "Current Research in Green and Sustainable Chemistry",
+    "volume": "3",
+    "issue": "",
+    "pages": "100041",
+    "doi": "10.1016/j.crgsc.2020.100041",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{adnan2020}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [
+      "rec-0024",
+      "rec-0040"
+    ],
+    "identifiers": [
+      "10.1016/j.crgsc.2020.100041"
+    ],
+    "canonical": "rec-0024",
+    "filled_from_duplicates": [],
+    "merged_id": "rec-0024"
+  },
+  {
+    "id": "rec-0025",
+    "source_index": 24,
+    "source_format": "bibtex",
+    "raw_key": "narender2007",
+    "type": "article",
+    "title": "A simple and highly efficient method for the synthesis of chalcones by using borontrifluoride-etherate",
+    "authors": [
+      {
+        "family": "Narender",
+        "given": "T."
+      },
+      {
+        "family": "Papi Reddy",
+        "given": "K."
+      }
+    ],
+    "year": 2007,
+    "container": "Tetrahedron Letters",
+    "volume": "48",
+    "issue": "18",
+    "pages": "3177-3180",
+    "doi": "10.1016/j.tetlet.2007.03.054",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{narender2007}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.tetlet.2007.03.054"
+    ],
+    "canonical": "rec-0025",
+    "merged_id": "rec-0025"
+  },
+  {
+    "id": "rec-0026",
+    "source_index": 25,
+    "source_format": "bibtex",
+    "raw_key": "qian2011",
+    "type": "article",
+    "title": "Synthesis of Chalcones via Claisen-Schmidt Reaction Catalyzed by Sulfonic Acid-Functional Ionic Liquids",
+    "authors": [
+      {
+        "family": "Qian",
+        "given": "Hua"
+      },
+      {
+        "family": "Liu",
+        "given": "Dabin"
+      },
+      {
+        "family": "Lv",
+        "given": "Chunxu"
+      }
+    ],
+    "year": 2011,
+    "container": "Industrial & Engineering Chemistry Research",
+    "volume": "50",
+    "issue": "2",
+    "pages": "1146-1149",
+    "doi": "10.1021/ie101790k",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{qian2011}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/ie101790k"
+    ],
+    "canonical": "rec-0026",
+    "merged_id": "rec-0026"
+  },
+  {
+    "id": "rec-0027",
+    "source_index": 26,
+    "source_format": "bibtex",
+    "raw_key": "tiecco2016",
+    "type": "article",
+    "title": "Carbon-carbon bond formation in acid deep eutectic solvent: chalcones synthesis via Claisen-Schmidt reaction",
+    "authors": [
+      {
+        "family": "Tiecco",
+        "given": "Matteo"
+      },
+      {
+        "family": "Germani",
+        "given": "Raimondo"
+      },
+      {
+        "family": "Cardellini",
+        "given": "Fabio"
+      }
+    ],
+    "year": 2016,
+    "container": "RSC Advances",
+    "volume": "6",
+    "issue": "49",
+    "pages": "43740-43747",
+    "doi": "10.1039/c6ra04721a",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "Claisen-Schmidt reaction in acid deep eutectic solvent without the use of acid or basic catalyst.",
+    "language": "en",
+    "raw": "@article{tiecco2016}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/c6ra04721a"
+    ],
+    "canonical": "rec-0027",
+    "merged_id": "rec-0027"
+  },
+  {
+    "id": "rec-0028",
+    "source_index": 27,
+    "source_format": "bibtex",
+    "raw_key": "shen2008",
+    "type": "article",
+    "title": "Brønsted acidic ionic liquids as dual catalyst and solvent for environmentally friendly synthesis of chalcone",
+    "authors": [
+      {
+        "family": "Shen",
+        "given": "Jianghan"
+      },
+      {
+        "family": "Wang",
+        "given": "Hua"
+      },
+      {
+        "family": "Liu",
+        "given": "Hongchao"
+      },
+      {
+        "family": "Sun",
+        "given": "Ying"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhongmin"
+      }
+    ],
+    "year": 2008,
+    "container": "Journal of Molecular Catalysis A: Chemical",
+    "volume": "280",
+    "issue": "1-2",
+    "pages": "24-28",
+    "doi": "10.1016/j.molcata.2007.10.021",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{shen2008}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.molcata.2007.10.021"
+    ],
+    "canonical": "rec-0028",
+    "merged_id": "rec-0028"
+  },
+  {
+    "id": "rec-0029",
+    "source_index": 28,
+    "source_format": "bibtex",
+    "raw_key": "vanaken2006",
+    "type": "article",
+    "title": "EcoScale, a semi-quantitative tool to select an organic preparation based on economical and ecological parameters",
+    "authors": [
+      {
+        "family": "Van Aken",
+        "given": "Koen"
+      },
+      {
+        "family": "Strekowski",
+        "given": "Lucjan"
+      },
+      {
+        "family": "Patiny",
+        "given": "Luc"
+      }
+    ],
+    "year": 2006,
+    "container": "Beilstein Journal of Organic Chemistry",
+    "volume": "2",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1186/1860-5397-2-3",
+    "url": "",
+    "publisher": "Beilstein Institut",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{vanaken2006}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1186/1860-5397-2-3"
+    ],
+    "canonical": "rec-0029",
+    "merged_id": "rec-0029"
+  },
+  {
+    "id": "rec-0030",
+    "source_index": 29,
+    "source_format": "bibtex",
+    "raw_key": "pucihar2025",
+    "type": "article",
+    "title": "Self-optimization of Claisen-Schmidt condensation in an automated microflow reaction system using machine learning",
+    "authors": [
+      {
+        "family": "Pucihar",
+        "given": "Urh"
+      },
+      {
+        "family": "Vračar",
+        "given": "Petar"
+      },
+      {
+        "family": "Bitenc",
+        "given": "Marko"
+      },
+      {
+        "family": "Kopač",
+        "given": "Tilen"
+      }
+    ],
+    "year": 2025,
+    "container": "Computers & Chemical Engineering",
+    "volume": "201",
+    "issue": "",
+    "pages": "109261",
+    "doi": "10.1016/j.compchemeng.2025.109261",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{pucihar2025}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.compchemeng.2025.109261"
+    ],
+    "canonical": "rec-0030",
+    "merged_id": "rec-0030"
+  },
+  {
+    "id": "rec-0031",
+    "source_index": 30,
+    "source_format": "bibtex",
+    "raw_key": "yang2016",
+    "type": "article",
+    "title": "Hierarchical flowerlike magnesium oxide hollow spheres with extremely high surface area for adsorption and catalysis",
+    "authors": [
+      {
+        "family": "Yang",
+        "given": "Shuliang"
+      },
+      {
+        "family": "Huang",
+        "given": "Peipei"
+      },
+      {
+        "family": "Peng",
+        "given": "Li"
+      },
+      {
+        "family": "Cao",
+        "given": "Changyan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yanan"
+      },
+      {
+        "family": "Wei",
+        "given": "Fang"
+      },
+      {
+        "family": "Sun",
+        "given": "Yongbin"
+      },
+      {
+        "family": "Song",
+        "given": "Weiguo"
+      }
+    ],
+    "year": 2016,
+    "container": "Journal of Materials Chemistry A",
+    "volume": "4",
+    "issue": "2",
+    "pages": "400-406",
+    "doi": "10.1039/c5ta08542j",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "3D hierarchical flowerlike MgO hollow spheres with extremely high surface area showed excellent adsorption properties for heavy metal ions and catalytic properties for the Claisen-Schmidt condensation reaction.",
+    "language": "en",
+    "raw": "@article{yang2016}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/c5ta08542j"
+    ],
+    "canonical": "rec-0031",
+    "merged_id": "rec-0031"
+  },
+  {
+    "id": "rec-0032",
+    "source_index": 31,
+    "source_format": "bibtex",
+    "raw_key": "lahyani2013",
+    "type": "article",
+    "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+    "authors": [
+      {
+        "family": "Lahyani",
+        "given": "Achraf"
+      },
+      {
+        "family": "Chtourou",
+        "given": "Manef"
+      },
+      {
+        "family": "Frikha",
+        "given": "Mohamed Hédi"
+      },
+      {
+        "family": "Trabelsi",
+        "given": "Mahmoud"
+      }
+    ],
+    "year": 2013,
+    "container": "Ultrasonics Sonochemistry",
+    "volume": "20",
+    "issue": "5",
+    "pages": "1296-1301",
+    "doi": "10.1016/j.ultsonch.2013.01.017",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{lahyani2013}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.ultsonch.2013.01.017"
+    ],
+    "canonical": "rec-0032",
+    "merged_id": "rec-0032"
+  },
+  {
+    "id": "rec-0033",
+    "source_index": 32,
+    "source_format": "bibtex",
+    "raw_key": "tedesco2026",
+    "type": "article",
+    "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+    "authors": [
+      {
+        "family": "Tedesco",
+        "given": "Laura"
+      },
+      {
+        "family": "Verdini",
+        "given": "Federico"
+      },
+      {
+        "family": "Calcio Gaudino",
+        "given": "Emanuela"
+      },
+      {
+        "family": "Tabasso",
+        "given": "Silvia"
+      },
+      {
+        "family": "Arduino",
+        "given": "Irene"
+      },
+      {
+        "family": "Lembo",
+        "given": "David"
+      },
+      {
+        "family": "Donalisio",
+        "given": "Manuela"
+      },
+      {
+        "family": "Cravotto",
+        "given": "Giancarlo"
+      },
+      {
+        "family": "Manzoli",
+        "given": "Maela"
+      }
+    ],
+    "year": 2026,
+    "container": "Green Chemistry",
+    "volume": "28",
+    "issue": "12",
+    "pages": "5334-5346",
+    "doi": "10.1039/d5gc06471f",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "Microwave-assisted solvent-free synthesis of antiviral furanochalcones using recyclable MgO: a sustainable protocol.",
+    "language": "en",
+    "raw": "@article{tedesco2026}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/d5gc06471f"
+    ],
+    "canonical": "rec-0033",
+    "merged_id": "rec-0033"
+  },
+  {
+    "id": "rec-0034",
+    "source_index": 33,
+    "source_format": "bibtex",
+    "raw_key": "henderson2011",
+    "type": "article",
+    "title": "Expanding GSK's solvent selection guide - embedding sustainability into solvent selection starting at medicinal chemistry",
+    "authors": [
+      {
+        "family": "Henderson",
+        "given": "Richard K."
+      },
+      {
+        "family": "Jiménez-González",
+        "given": "Concepción"
+      },
+      {
+        "family": "Constable",
+        "given": "David J. C."
+      },
+      {
+        "family": "Alston",
+        "given": "Sarah R."
+      },
+      {
+        "family": "Inglis",
+        "given": "Graham G. A."
+      },
+      {
+        "family": "Fisher",
+        "given": "Gail"
+      },
+      {
+        "family": "Sherwood",
+        "given": "James"
+      },
+      {
+        "family": "Binks",
+        "given": "Steve P."
+      },
+      {
+        "family": "Curzons",
+        "given": "Alan D."
+      }
+    ],
+    "year": 2011,
+    "container": "Green Chemistry",
+    "volume": "13",
+    "issue": "4",
+    "pages": "854",
+    "doi": "10.1039/c0gc00918k",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{henderson2011}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/c0gc00918k"
+    ],
+    "canonical": "rec-0034",
+    "merged_id": "rec-0034"
+  },
+  {
+    "id": "rec-0035",
+    "source_index": 34,
+    "source_format": "bibtex",
+    "raw_key": "godara2024",
+    "type": "article",
+    "title": "Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study",
+    "authors": [
+      {
+        "family": "Godara",
+        "given": "Rajni"
+      },
+      {
+        "family": "Tripathi",
+        "given": "Kailashpati"
+      },
+      {
+        "family": "Kumar",
+        "given": "Rakesh"
+      },
+      {
+        "family": "Kaushik",
+        "given": "Parshant"
+      },
+      {
+        "family": "Rana",
+        "given": "Virendra Singh"
+      },
+      {
+        "family": "Kumar",
+        "given": "Rajesh"
+      },
+      {
+        "family": "Mandal",
+        "given": "Abhishek"
+      },
+      {
+        "family": "Shanmugam",
+        "given": "V."
+      },
+      {
+        "family": "Pankaj",
+        "given": ""
+      },
+      {
+        "family": "Shakil",
+        "given": "Najam Akhtar"
+      }
+    ],
+    "year": 2024,
+    "container": "Results in Chemistry",
+    "volume": "12",
+    "issue": "",
+    "pages": "101912",
+    "doi": "10.1016/j.rechem.2024.101912",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{godara2024}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1016/j.rechem.2024.101912"
+    ],
+    "canonical": "rec-0035",
+    "merged_id": "rec-0035"
+  },
+  {
+    "id": "rec-0036",
+    "source_index": 35,
+    "source_format": "bibtex",
+    "raw_key": "kernaghan2024",
+    "type": "article",
+    "title": "A tutorial review for research laboratories to support the vital path toward inherently sustainable and green synthetic chemistry",
+    "authors": [
+      {
+        "family": "Kernaghan",
+        "given": "Sarah M."
+      },
+      {
+        "family": "Coady",
+        "given": "Tracey"
+      },
+      {
+        "family": "Kinsella",
+        "given": "Michael"
+      },
+      {
+        "family": "Lennon",
+        "given": "Claire M."
+      }
+    ],
+    "year": 2024,
+    "container": "RSC Sustainability",
+    "volume": "2",
+    "issue": "3",
+    "pages": "578-607",
+    "doi": "10.1039/d3su00324h",
+    "url": "",
+    "publisher": "Royal Society of Chemistry (RSC)",
+    "abstract": "Journeying towards inherently sustainable and green synthetic chemistry. Commitment to change and (re)design of practices, processes and goals, through reflection, awareness and education.",
+    "language": "en",
+    "raw": "@article{kernaghan2024}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1039/d3su00324h"
+    ],
+    "canonical": "rec-0036",
+    "merged_id": "rec-0036"
+  },
+  {
+    "id": "rec-0037",
+    "source_index": 36,
+    "source_format": "bibtex",
+    "raw_key": "alidmat2026",
+    "type": "article",
+    "title": "Chalcones: multifunctional scaffolds bridging synthesis, structure-activity relationships, and therapeutic applications: a review",
+    "authors": [
+      {
+        "family": "Alidmat",
+        "given": "M. M."
+      },
+      {
+        "family": "Alshhab",
+        "given": "A."
+      },
+      {
+        "family": "Alokour",
+        "given": "M."
+      }
+    ],
+    "year": 2026,
+    "container": "J. Chem. Rev. 8",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48309/jcr.2026.547064.1503",
+    "url": "",
+    "publisher": "",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{alidmat2026}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.48309/jcr.2026.547064.1503"
+    ],
+    "canonical": "rec-0037",
+    "merged_id": "rec-0037"
+  },
+  {
+    "id": "rec-0038",
+    "source_index": 37,
+    "source_format": "bibtex",
+    "raw_key": "jimenezgonzalez2011",
+    "type": "article",
+    "title": "Using the Right Green Yardstick: Why Process Mass Intensity Is Used in the Pharmaceutical Industry To Drive More Sustainable Processes",
+    "authors": [
+      {
+        "family": "Jimenez-Gonzalez",
+        "given": "Concepcion"
+      },
+      {
+        "family": "Ponder",
+        "given": "Celia S."
+      },
+      {
+        "family": "Broxterman",
+        "given": "Quirinus B."
+      },
+      {
+        "family": "Manley",
+        "given": "Julie B."
+      }
+    ],
+    "year": 2011,
+    "container": "Organic Process Research & Development",
+    "volume": "15",
+    "issue": "4",
+    "pages": "912-917",
+    "doi": "10.1021/op200097d",
+    "url": "",
+    "publisher": "American Chemical Society (ACS)",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{jimenezgonzalez2011}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1021/op200097d"
+    ],
+    "canonical": "rec-0038",
+    "merged_id": "rec-0038"
+  },
+  {
+    "id": "rec-0039",
+    "source_index": 38,
+    "source_format": "bibtex",
+    "raw_key": "climent1995",
+    "type": "article",
+    "title": "Base Catalysis for Fine Chemicals Production: Claisen-Schmidt Condensation on Zeolites and Hydrotalcites for the Production of Chalcones and Flavanones of Pharmaceutical Interest",
+    "authors": [
+      {
+        "family": "Climent",
+        "given": "M.J."
+      },
+      {
+        "family": "Corma",
+        "given": "A."
+      },
+      {
+        "family": "Iborra",
+        "given": "S."
+      },
+      {
+        "family": "Primo",
+        "given": "J."
+      }
+    ],
+    "year": 1995,
+    "container": "Journal of Catalysis",
+    "volume": "151",
+    "issue": "1",
+    "pages": "60-66",
+    "doi": "10.1006/jcat.1995.1008",
+    "url": "",
+    "publisher": "Elsevier BV",
+    "abstract": "",
+    "language": "en",
+    "raw": "@article{climent1995}",
+    "missing": [],
+    "inferred": [],
+    "merged_from": [],
+    "identifiers": [
+      "10.1006/jcat.1995.1008"
+    ],
+    "canonical": "rec-0039",
+    "merged_id": "rec-0039"
+  }
+]

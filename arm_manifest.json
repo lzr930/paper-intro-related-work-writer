@@ -8,7 +8,8 @@
       "分得清：相关工作按路线分组比较",
       "说得实：空白由已引文献缺口推出、断言有证据",
       "对得上：贡献与结果对应、引用可逐条核对"
-    ]
+    ],
+    "github_url": "https://github.com/lzr930/paper-intro-related-work-writer"
   },
   "entrypoint": "scripts/run_all.py",
   "entrypoint_args": [
@@ -227,5 +228,28 @@
       "trace": "决策与逐句绑定记录在 evidence-map.json 与 qa-report.json",
       "characterization": "characterization.json 按四个考察点给出对照值"
     }
+  },
+  "qa": {
+    "audit_checks": 20,
+    "audit_errors": 0,
+    "audit_warnings": 4,
+    "citation_slots": 39,
+    "unresolved": 0,
+    "groups": 4,
+    "outputs": 11,
+    "baseline_comparison": "gap_locators 0->3, groups 0->4, filler sentences 2->0",
+    "selfcheck": "src/reproduce.py 11/11 rows passed",
+    "reproduce": "RESULT: PASS"
+  },
+  "evidence_map": {
+    "result": "examples/demo-case/output/result.json",
+    "draft": "examples/demo-case/output/introduction.draft.md",
+    "groups": "examples/demo-case/output/related-work.groups.md",
+    "evidence_map": "examples/demo-case/output/evidence-map.json",
+    "citation_map": "examples/demo-case/output/citation-map.json",
+    "uncertainty": "examples/demo-case/output/uncertainty.json",
+    "rubric_mapping": "references/quality-rubric.md",
+    "output_contract": "references/output-contract.md",
+    "run_log": "results/run.txt"
   }
 }

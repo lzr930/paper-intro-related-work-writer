@@ -1,5 +1,8 @@
 # paper-intro-related-work-writer
 
+> 公开仓库：https://github.com/lzr930/paper-intro-related-work-writer （与本包同步）。
+> 评分维度逐项对照表：`references/quality-rubric.md`；输出契约：`references/output-contract.md`。
+
 把"引言与相关工作写作"做成可核验的管线：**立得住、分得清、说得实、对得上**。
 
 从一份事实底稿（已发表综述）+ 一个文献库出发，产出四个小节齐全、每句可追溯的
