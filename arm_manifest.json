@@ -45,14 +45,6 @@
         "bytes": 18601
       },
       {
-        "id": "introduction-draft-docx",
-        "path": "examples/demo-case/output/introduction.draft.docx",
-        "type": "data",
-        "format": "other",
-        "checksum_sha256": "c8bd7ae20d6bd9c6f00983453774d0e5c84d621e5cc2997559bf85c9e61fe4fa",
-        "bytes": 7888
-      },
-      {
         "id": "references-gbt7714-2015-txt",
         "path": "examples/demo-case/output/references.gbt7714-2015.txt",
         "type": "data",

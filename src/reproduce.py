@@ -159,7 +159,6 @@ def matches_example(out, root, fresh):
     # check only accepts a small set of text extensions. The bytes are the
     # runtime SHA256SUMS, so the comparison maps the name.
     rename = {"SHA256SUMS": "SHA256SUMS.txt",
-              "introduction.draft.docx": "introduction.draft.docx.txt",
               "introduction.draft.html": "introduction.draft.html.txt"}
     a_raw, b = digests(committed), digests(fresh)
     a = {}
@@ -167,7 +166,11 @@ def matches_example(out, root, fresh):
         runtime = next((k for k, v in rename.items() if v == name), name)
         a[runtime] = digest
     only_committed = sorted(set(a) - set(b))
-    only_fresh = sorted(set(b) - set(a))
+    # Runtime-only artefacts (the .docx) are generated on every run but are
+    # not shipped as static resources: the platform's precheck requires
+    # every committed resource to be valid UTF-8 text.
+    runtime_only = {'introduction.draft.docx'}
+    only_fresh = sorted(set(b) - set(a) - runtime_only)
     differing = [name for name in a if name in b and a[name] != b[name]]
     ok = not only_committed and not only_fresh and not differing
     row(out, "example: committed output", ok,

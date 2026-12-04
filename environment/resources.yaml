@@ -55,7 +55,7 @@ limits:
 
 artifacts:
   - introduction.draft.md       # 四小节草稿（GB/T 7714-2015 上标编号）
-  - introduction.draft.docx     # Word 版本（真实上标；示例副本以 .txt 后缀随包过资源白名单）
+  - introduction.draft.docx     # Word 版本（真实上标；运行时生成，不随静态资源提交——平台资源仅收 UTF-8 文本）
   - introduction.draft.html     # 渲染预览
   - references.<style>.txt      # 文末参考文献表
   - related-work.groups.md      # 分组比较表（可读）

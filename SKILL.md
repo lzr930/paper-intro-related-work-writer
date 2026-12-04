@@ -45,7 +45,7 @@ python scripts/run_all.py --input <input_dir> --work <work_dir> --out <output_di
 
 ## 输出
 
-`introduction.draft.md / .docx / .html`、`references.<style>.txt`、
+`introduction.draft.md / .docx / .html`（.docx 为运行时产物，不随示例包提交）、`references.<style>.txt`、
 `related-work.groups.{md,json}`（分组比较表）、`evidence-map.json`
 （逐句：tag=sourced/judgment、支撑文献、覆盖分、locator）、
 `citation-map.json`、`uncertainty.json`、`change-log.json`、

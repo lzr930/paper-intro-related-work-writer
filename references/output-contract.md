@@ -24,7 +24,7 @@
 | 文件 | 内容 |
 |---|---|
 | `introduction.draft.md` | 四小节草稿 + References（GB/T 7714—2015 顺序编码上标） |
-| `introduction.draft.docx` | Word 版，真实 superscript run，6 部件全部可解析 |
+| `introduction.draft.docx` | Word 版，真实 superscript run，6 部件全部可解析（运行时生成，不随示例包提交） |
 | `introduction.draft.html` | 内嵌 CSS 预览 |
 | `references.<style>.txt` | `[n] AUTHORS. Title[J]. Container, year, vol(iss): pages. DOI:…` |
 | `related-work.groups.md` / `.json` | 分组比较表（members / method_terms / limitation_cues） |
