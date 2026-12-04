@@ -22,7 +22,7 @@
     "2026-12-04T00:00:00Z"
   ],
   "execution": {
-    "log_path": "results/run.log",
+    "log_path": "results/run.txt",
     "exit_code": 0,
     "ran_at": "2026-12-04T02:36:57.496217Z",
     "ran_by": "agent:paper-intro-related-work-writer",
@@ -118,7 +118,7 @@
       },
       {
         "id": "run-log",
-        "path": "results/run.log",
+        "path": "results/run.txt",
         "type": "log",
         "format": "txt",
         "checksum_sha256": "aae243446a0304767fc995cc28a8d84c23d5e16ba70063414a14d856308a85f8",
@@ -187,9 +187,9 @@
   ],
   "trace": {
     "files": [
-      "results/run.log"
+      "results/run.txt"
     ],
-    "note": "run.log 为一次真实运行的日志（exit 0）；决策记录在 evidence-map 与 qa-report"
+    "note": "run.txt 为一次真实运行的日志（exit 0）；决策记录在 evidence-map 与 qa-report"
   },
   "characterization": {
     "path": "characterization.json"
@@ -231,7 +231,7 @@
     "next_suggestion": "让 LLM 在管线草稿基础上改写措辞（保持 markers 与 locators 不动），再由同一审计校验改写后的稿子——检验'改写不破坏绑定'这一更强性质；或接入 DOI 注册机构联网核验元数据。",
     "modality_notes": {
       "skills": "scripts/ 16 模块 + assets/styles.json，纯标准库",
-      "execution": "results/run.log 为一次真实运行，exit 0",
+      "execution": "results/run.txt 为一次真实运行，exit 0",
       "trace": "决策与逐句绑定记录在 evidence-map.json 与 qa-report.json",
       "characterization": "characterization.json 按四个考察点给出对照值"
     }

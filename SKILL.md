@@ -38,7 +38,7 @@ python scripts/run_all.py --input <input_dir> --work <work_dir> --out <output_di
 |---|---|---|
 | `case.json` | 是 | `case_id`、`style`（gbt7714-2015 / apa-7 / vancouver）、`routes`（可选分组路由）、`contributions`（可选贡献条目+evidence）、`group_dimension` |
 | `manuscript.md`（或 .txt/.tex/.pdf） | 是 | 事实底稿 |
-| `library.bib`（或 .ris/.json/.txt） | 是 | 文献库；重复条目先合并 |
+| `library.bib`（或 .ris/.json/.txt，也可带 .txt 双后缀） | 是 | 文献库；重复条目先合并；格式按扩展名或内容嗅探 |
 | `task.md` | 否 | 任务说明，供 Agent 理解 |
 
 退出码：0 成功（warning 不影响）；1 审计有 error；2 缺输入；3 输入不可读。
@@ -49,7 +49,7 @@ python scripts/run_all.py --input <input_dir> --work <work_dir> --out <output_di
 `related-work.groups.{md,json}`（分组比较表）、`evidence-map.json`
 （逐句：tag=sourced/judgment、支撑文献、覆盖分、locator）、
 `citation-map.json`、`uncertainty.json`、`change-log.json`、
-`qa-report.json`、`result.json`、`SHA256SUMS`。
+`qa-report.json`、`result.json`、`SHA256SUMS`（示例包内以 `SHA256SUMS.txt` 后缀随包，运行时仍为 `SHA256SUMS`）。
 
 ## 处理流程
 

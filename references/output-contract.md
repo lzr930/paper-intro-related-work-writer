@@ -34,7 +34,7 @@
 | `change-log.json` | 输入哈希 + "从零起草，每句见 evidence-map" |
 | `qa-report.json` | 20 项审计明细（id / level / pass / count / detail） |
 | `result.json` | 上述汇总 |
-| `SHA256SUMS` | 全部产物哈希 |
+| `SHA256SUMS` | 全部产物哈希（示例包内以 `SHA256SUMS.txt` 后缀随包） |
 
 ## evidence-map 的关键列
 

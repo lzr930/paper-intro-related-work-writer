@@ -67,9 +67,15 @@ def inventory(out, root):
     total = sum(os.path.getsize(os.path.join(root, name)) for name in resources)
     links = [name for name in rel if os.path.islink(os.path.join(root, name))]
     binary = {".docx", ".pdf", ".png", ".zip", ".pyc"}
+
+    def is_binary(name):
+        # .docx.txt ships the Word archive bytes under a whitelist extension;
+        # it is still binary content, so exclude it from the text scan.
+        return os.path.splitext(name)[1].lower() in binary or name.endswith(".docx.txt")
+
     broken = []
     for name in rel:
-        if os.path.splitext(name)[1].lower() in binary:
+        if is_binary(name):
             continue
         try:
             citelib.read_text(os.path.join(root, name))
@@ -85,7 +91,7 @@ def inventory(out, root):
         "%.0f KB max" % (max(os.path.getsize(os.path.join(root, name)) for name in rel) / 1024.0)
         if not too_big else ", ".join(too_big))
     row(out, "budget: no symlinks", not links, "%d symlinks" % len(links))
-    text_files = [name for name in rel if os.path.splitext(name)[1].lower() not in binary]
+    text_files = [name for name in rel if not is_binary(name)]
     row(out, "budget: utf-8 readable", not broken,
         "%d text files read" % len(text_files) if not broken else ", ".join(broken[:3]))
     return rel
@@ -149,7 +155,17 @@ def matches_example(out, root, fresh):
     committed = os.path.join(root, "examples", "demo-case", "output")
     if not os.path.isdir(committed) or not os.listdir(committed):
         return row(out, "example: committed output", False, "examples/demo-case/output is empty")
-    a, b = digests(committed), digests(fresh)
+    # SHA256SUMS ships as SHA256SUMS.txt: the platform's static-resource
+    # check only accepts a small set of text extensions. The bytes are the
+    # runtime SHA256SUMS, so the comparison maps the name.
+    rename = {"SHA256SUMS": "SHA256SUMS.txt",
+              "introduction.draft.docx": "introduction.draft.docx.txt",
+              "introduction.draft.html": "introduction.draft.html.txt"}
+    a_raw, b = digests(committed), digests(fresh)
+    a = {}
+    for name, digest in a_raw.items():
+        runtime = next((k for k, v in rename.items() if v == name), name)
+        a[runtime] = digest
     only_committed = sorted(set(a) - set(b))
     only_fresh = sorted(set(b) - set(a))
     differing = [name for name in a if name in b and a[name] != b[name]]

@@ -234,7 +234,7 @@
     },
     {
       "kind": "library",
-      "path": "library.bib",
+      "path": "library.bib.txt",
       "format": "bibtex",
       "sha256": "71345b46f86bc701a9e951e00fbc4e5fc043f7490d3f0e1d3821b3d64bee4d90",
       "records": 41

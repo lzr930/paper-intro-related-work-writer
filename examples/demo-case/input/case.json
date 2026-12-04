@@ -102,7 +102,7 @@
  ],
  "inputs": {
   "manuscript": "manuscript.md",
-  "library": "library.bib",
+  "library": "library.bib.txt",
   "corpus_manifest": "corpus-manifest.json"
  },
  "output_contract": [

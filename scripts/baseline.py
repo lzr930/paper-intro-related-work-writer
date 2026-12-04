@@ -102,7 +102,10 @@ def main(argv=None):
     parser.add_argument("--work", default=".t/baseline")
     args = parser.parse_args(argv)
 
-    records_raw, _fmt = lib.load(os.path.join(args.input, "library.bib"))
+    bib = os.path.join(args.input, "library.bib")
+    if not os.path.exists(bib):
+        bib = os.path.join(args.input, "library.bib.txt")
+    records_raw, _fmt = lib.load(bib)
     records = dedup.cluster(records_raw)["records"]
 
     baseline_md = naive_draft(records)

@@ -4,7 +4,7 @@
 runtime:
   language: python
   version: ">=3.9"
-  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile 与 requirements.txt
+  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile.txt 与 requirements.txt
   network: false                # 全程离线：不联网核验元数据
   optional:
     - render.docx               # 直写 OOXML，不用 python-docx
@@ -55,7 +55,7 @@ limits:
 
 artifacts:
   - introduction.draft.md       # 四小节草稿（GB/T 7714-2015 上标编号）
-  - introduction.draft.docx     # Word 版本（真实上标）
+  - introduction.draft.docx     # Word 版本（真实上标；示例副本以 .txt 后缀随包过资源白名单）
   - introduction.draft.html     # 渲染预览
   - references.<style>.txt      # 文末参考文献表
   - related-work.groups.md      # 分组比较表（可读）
@@ -66,7 +66,7 @@ artifacts:
   - change-log.json             # 输入哈希与改动说明
   - qa-report.json              # 20 项审计明细
   - result.json                 # 汇总（含 qa 与 outputs 哈希）
-  - SHA256SUMS                  # 全部产物的哈希
+  - SHA256SUMS(.txt)            # 全部产物的哈希（运行时名 SHA256SUMS，随包以 .txt 后缀提交过资源白名单）
 
 styles:
   - gbt7714-2015

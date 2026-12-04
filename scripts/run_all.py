@@ -49,6 +49,10 @@ def discover(input_dir):
             found["library"] = os.path.join(input_dir, name)
         elif low.startswith("library") and low.endswith(".ris") and "library" not in found:
             found.setdefault("library", os.path.join(input_dir, name))
+        elif low.startswith("library") and low.endswith(".bib.txt") and "library" not in found:
+            found["library"] = os.path.join(input_dir, name)
+        elif low.startswith("library") and low.endswith(".ris.txt") and "library" not in found:
+            found.setdefault("library", os.path.join(input_dir, name))
     missing = [key for key in ("case", "manuscript", "library") if key not in found]
     return found, missing
 
