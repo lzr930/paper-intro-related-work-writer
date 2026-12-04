@@ -1,0 +1,12 @@
+# 运行期中间态
+.t/
+.scratch/
+__pycache__/
+*.pyc
+examples/demo-case/.work/
+examples/demo-case/.baseline/
+
+# 平台的输出目录（示例产物是刻意提交的，不在此列）
+/work/
+/input/
+/output/
