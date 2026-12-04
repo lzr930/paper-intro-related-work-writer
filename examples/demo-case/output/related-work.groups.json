@@ -1,0 +1,173 @@
+{
+ "groups": [
+  {
+   "id": "grp-activation",
+   "label": "Catalytic and activation routes",
+   "dimension": "how the reaction is driven",
+   "members": [
+    "rec-0004",
+    "rec-0008",
+    "rec-0009",
+    "rec-0010",
+    "rec-0014",
+    "rec-0015",
+    "rec-0018",
+    "rec-0019",
+    "rec-0021",
+    "rec-0026",
+    "rec-0027",
+    "rec-0028",
+    "rec-0030",
+    "rec-0031",
+    "rec-0032",
+    "rec-0033",
+    "rec-0039"
+   ]
+  },
+  {
+   "id": "grp-media",
+   "label": "Alternative reaction media",
+   "dimension": "what medium is used",
+   "members": [
+    "rec-0007",
+    "rec-0024"
+   ]
+  },
+  {
+   "id": "grp-metrics",
+   "label": "Green metrics and assessment tools",
+   "dimension": "what is measured",
+   "members": [
+    "rec-0002",
+    "rec-0003",
+    "rec-0005",
+    "rec-0006",
+    "rec-0012",
+    "rec-0013",
+    "rec-0017",
+    "rec-0029",
+    "rec-0034",
+    "rec-0036",
+    "rec-0038"
+   ]
+  },
+  {
+   "id": "grp-bioactivity",
+   "label": "Biological activity and applications",
+   "dimension": "what is applied",
+   "members": [
+    "rec-0011",
+    "rec-0016",
+    "rec-0020",
+    "rec-0022",
+    "rec-0023",
+    "rec-0035",
+    "rec-0037"
+   ]
+  }
+ ],
+ "ungrouped": [
+  "rec-0001",
+  "rec-0025"
+ ],
+ "comparison": [
+  {
+   "group": "grp-activation",
+   "label": "Catalytic and activation routes",
+   "dimension": "how the reaction is driven",
+   "members": [
+    "rec-0004",
+    "rec-0008",
+    "rec-0009",
+    "rec-0010",
+    "rec-0014",
+    "rec-0015",
+    "rec-0018",
+    "rec-0019",
+    "rec-0021",
+    "rec-0026",
+    "rec-0027",
+    "rec-0028",
+    "rec-0030",
+    "rec-0031",
+    "rec-0032",
+    "rec-0033",
+    "rec-0039"
+   ],
+   "method_terms": [
+    "condensation",
+    "microwave",
+    "review",
+    "solvent",
+    "synthesis"
+   ],
+   "n": 17,
+   "limitation_cues": [
+    {
+     "member": "rec-0014",
+     "cue": "limitation"
+    }
+   ]
+  },
+  {
+   "group": "grp-media",
+   "label": "Alternative reaction media",
+   "dimension": "what medium is used",
+   "members": [
+    "rec-0007",
+    "rec-0024"
+   ],
+   "method_terms": [
+    "solvent"
+   ],
+   "n": 2,
+   "limitation_cues": []
+  },
+  {
+   "group": "grp-metrics",
+   "label": "Green metrics and assessment tools",
+   "dimension": "what is measured",
+   "members": [
+    "rec-0002",
+    "rec-0003",
+    "rec-0005",
+    "rec-0006",
+    "rec-0012",
+    "rec-0013",
+    "rec-0017",
+    "rec-0029",
+    "rec-0034",
+    "rec-0036",
+    "rec-0038"
+   ],
+   "method_terms": [
+    "preparation",
+    "review",
+    "solvent"
+   ],
+   "n": 11,
+   "limitation_cues": []
+  },
+  {
+   "group": "grp-bioactivity",
+   "label": "Biological activity and applications",
+   "dimension": "what is applied",
+   "members": [
+    "rec-0011",
+    "rec-0016",
+    "rec-0020",
+    "rec-0022",
+    "rec-0023",
+    "rec-0035",
+    "rec-0037"
+   ],
+   "method_terms": [
+    "evaluation",
+    "review",
+    "synthesis"
+   ],
+   "n": 7,
+   "limitation_cues": []
+  }
+ ]
+}

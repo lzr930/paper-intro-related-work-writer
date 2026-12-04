@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "kind": "sentence_dropped_unsupported",
+   "section": "related_work",
+   "sentence": "The grouped comparison below follows one dimension per group; members are listed oldest first.",
+   "tag": "needs_review",
+   "reason": "assertive without citation or hedge"
+  },
+  {
+   "kind": "record_not_grouped",
+   "record_id": "rec-0001",
+   "reason": "no route pattern matched title/abstract"
+  },
+  {
+   "kind": "record_not_grouped",
+   "record_id": "rec-0025",
+   "reason": "no route pattern matched title/abstract"
+  },
+  {
+   "kind": "record_missing_fields",
+   "record_id": "rec-0001",
+   "fields": [
+    "authors"
+   ]
+  }
+ ],
+ "limits": [
+  "paraphrase support is measured against title/abstract words only",
+  "limitation cues are lexical; a cue-less sentence may still be a limitation",
+  "grouping keywords come from the case config; derived mode is a fallback",
+  "no network access: record metadata is taken as supplied by the library"
+ ]
+}

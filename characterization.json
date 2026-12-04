@@ -1,0 +1,197 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "立得住 / no filler openers",
+      "metric": "exact_match",
+      "actual_value": {
+        "filler_hits": 0
+      },
+      "reference_value": {
+        "filler_hits": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "8 个空转铺垫正则（中英）逐句扫描渲染稿；基线同扫描命中 2 处。"
+    },
+    {
+      "target": "立得住 / every claim bound to a citation or judgement",
+      "metric": "exact_match",
+      "actual_value": {
+        "unbound_sentences": 0,
+        "sourced_entries": 45,
+        "judgment_entries": 6,
+        "dropped": 1
+      },
+      "reference_value": {
+        "unbound_sentences": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "evidence-map-json",
+      "explanation": "逐段结构不变量：marker 数 >= sourced 句数；needs_review 句渲染前丢弃。"
+    },
+    {
+      "target": "分得清 / partition into comparable routes",
+      "metric": "exact_match",
+      "actual_value": {
+        "groups": 4,
+        "members": 37,
+        "ungrouped": 2
+      },
+      "reference_value": {
+        "groups": 4,
+        "members": 37,
+        "ungrouped": 2
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "related-work-groups-json",
+      "explanation": "先命中先得路由：组不重叠（GROUPED_PARTITION），大小和=37=库去重后大小。"
+    },
+    {
+      "target": "说得实 / gap derived from real limitation statements",
+      "metric": "exact_match",
+      "actual_value": {
+        "gap_quotes": 3,
+        "locators_resolve": true,
+        "from_limitations": true
+      },
+      "reference_value": {
+        "gap_quotes": 3,
+        "locators_resolve": true,
+        "from_limitations": true
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "introduction-draft-md",
+      "explanation": "3 条引句全部带 src-block@start-end locator；审计重放偏移与底稿比对。"
+    },
+    {
+      "target": "对得上 / contributions trace to evidence",
+      "metric": "exact_match",
+      "actual_value": {
+        "contributions": 3,
+        "with_evidence": 3,
+        "bad_locators": 0
+      },
+      "reference_value": {
+        "contributions": 3,
+        "with_evidence": 3,
+        "bad_locators": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "result-json",
+      "explanation": "6 个 evidence locator 全部 roundtrip 到事实底稿。"
+    },
+    {
+      "target": "对得上 / citations resolve without guessing",
+      "metric": "exact_match",
+      "actual_value": {
+        "slots": 39,
+        "unresolved": 0,
+        "needs_review": 0,
+        "keyed": 2
+      },
+      "reference_value": {
+        "unresolved": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "citation-map-json",
+      "explanation": "39 槽全解析；同姓同年与多词姓氏走 keyed 引用（2 处），无猜测。"
+    },
+    {
+      "target": "全量审计",
+      "metric": "exact_match",
+      "actual_value": {
+        "checks": 20,
+        "errors": 0,
+        "warnings": 4
+      },
+      "reference_value": {
+        "checks": 20,
+        "errors": 0,
+        "warnings": 4
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "4 条 warning 为声明式：未被引用记录 2、弱转述、未分组 2。"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "target_style",
+      "min": 1,
+      "max": 3,
+      "unit": "styles",
+      "tested": true
+    },
+    {
+      "param": "library_size",
+      "min": 3,
+      "max": 41,
+      "unit": "records",
+      "tested": true
+    },
+    {
+      "param": "manuscript_size",
+      "min": 1,
+      "max": 49253,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "routes",
+      "min": 0,
+      "max": 4,
+      "unit": "explicit routes (0=derived)",
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "底稿没有任何局限性陈述",
+      "symptom": "空白节写免责声明，不编空白",
+      "evidence_artifact": "uncertainty-json"
+    },
+    {
+      "condition": "case 未提供 contributions",
+      "symptom": "action=declined，不发明贡献",
+      "evidence_artifact": "result-json"
+    },
+    {
+      "condition": "同姓同年+不同题",
+      "symptom": "keyed 引用而非作者-年份（避免猜配）",
+      "evidence_artifact": "evidence-map-json"
+    },
+    {
+      "condition": "文献库 <3 条",
+      "symptom": "LIBRARY_SMALL 警告",
+      "evidence_artifact": "qa-report-json"
+    },
+    {
+      "condition": "路由词表覆盖不住某文献",
+      "symptom": "UNGROUPED_RECORD 声明，不硬塞",
+      "evidence_artifact": "related-work-groups-json"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "routes 配置有无",
+      "range": "explicit 4 routes / derived",
+      "outcome_metric": "分组数",
+      "outcome_range": "4 / 自动派生(共享 idf 词)",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "param": "style",
+      "range": "gbt7714-2015 / apa-7 / vancouver",
+      "outcome_metric": "引用标记与列表格式",
+      "outcome_range": "三样式各自通过样式审计",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+ "checks": 20,
+ "errors": 0,
+ "warnings": 4,
+ "failed": {
+  "error": [],
+  "warning": []
+ },
+ "items": [
+  {
+   "id": "STANDS_NO_FILLER",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "STANDS_EVERY_CLAIM_BOUND",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "GROUPED_MIN",
+   "level": "error",
+   "pass": true,
+   "count": 4,
+   "detail": ""
+  },
+  {
+   "id": "GROUPED_DIMENSION_STATED",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "GROUPED_PARTITION",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "PARAPHRASE_SUPPORT",
+   "level": "error",
+   "pass": true,
+   "count": 1,
+   "detail": "n=1 below 0.5"
+  },
+  {
+   "id": "GAP_MIN_QUOTES",
+   "level": "error",
+   "pass": true,
+   "count": 3,
+   "detail": ""
+  },
+  {
+   "id": "GAP_LOCATORS_RESOLVE",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "GAP_FROM_LIMITATIONS",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "CONTRIBUTION_LOCATORS_RESOLVE",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "CONTRIBUTION_PRESENT",
+   "level": "error",
+   "pass": true,
+   "count": 3,
+   "detail": ""
+  },
+  {
+   "id": "NO_FABRICATED_RECORDS",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "MARKER_RESOLVES",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "NUMBERING_CONTIGUOUS",
+   "level": "error",
+   "pass": true,
+   "count": 37,
+   "detail": ""
+  },
+  {
+   "id": "LIST_MATCHES_MARKERS",
+   "level": "error",
+   "pass": true,
+   "count": 37,
+   "detail": ""
+  },
+  {
+   "id": "GROUP_HAS_SENTENCES",
+   "level": "error",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "id": "UNCITED_RECORD",
+   "level": "warning",
+   "pass": true,
+   "count": 2,
+   "detail": "declared: 2 records not cited in the draft"
+  },
+  {
+   "id": "PARAPHRASE_WEAK",
+   "level": "warning",
+   "pass": true,
+   "count": 1,
+   "detail": "declared: 1 paraphrases score below 0.5"
+  },
+  {
+   "id": "UNGROUPED_RECORD",
+   "level": "warning",
+   "pass": true,
+   "count": 2,
+   "detail": "declared: rec-0001,rec-0025"
+  },
+  {
+   "id": "SECTION_MIN_SENTENCES",
+   "level": "warning",
+   "pass": true,
+   "count": 0,
+   "detail": ""
+  }
+ ]
+}

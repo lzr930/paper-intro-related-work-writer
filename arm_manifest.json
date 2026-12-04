@@ -1,0 +1,239 @@
+{
+  "arm_version": "1.0",
+  "paper": {
+    "title": "写作08｜引言与相关工作写作",
+    "challenge_id": "product-arena-04-4b82ad21",
+    "target_claims": [
+      "立得住：背景指向真实脉络与具体问题",
+      "分得清：相关工作按路线分组比较",
+      "说得实：空白由已引文献缺口推出、断言有证据",
+      "对得上：贡献与结果对应、引用可逐条核对"
+    ]
+  },
+  "entrypoint": "scripts/run_all.py",
+  "entrypoint_args": [
+    "--input",
+    "examples/demo-case/input",
+    "--work",
+    ".t/work",
+    "--out",
+    "examples/demo-case/output",
+    "--built-at",
+    "2026-12-04T00:00:00Z"
+  ],
+  "execution": {
+    "log_path": "results/run.log",
+    "exit_code": 0,
+    "ran_at": "2026-12-04T02:36:57.496217Z",
+    "ran_by": "agent:paper-intro-related-work-writer",
+    "wall_time_s": 5.2,
+    "artifacts": [
+      {
+        "id": "introduction-draft-md",
+        "path": "examples/demo-case/output/introduction.draft.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "8c6ea1eae0e7d2fb5fc757afb1a064d0f20dba771d6a1c3fb4517266bf1627d0",
+        "bytes": 15833
+      },
+      {
+        "id": "introduction-draft-html",
+        "path": "examples/demo-case/output/introduction.draft.html",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "1ce93586a87b59c12db5a53cdc971c2fb468a2e2bdea68ea20f50d4b9f2a06b2",
+        "bytes": 18601
+      },
+      {
+        "id": "introduction-draft-docx",
+        "path": "examples/demo-case/output/introduction.draft.docx",
+        "type": "data",
+        "format": "other",
+        "checksum_sha256": "c8bd7ae20d6bd9c6f00983453774d0e5c84d621e5cc2997559bf85c9e61fe4fa",
+        "bytes": 7888
+      },
+      {
+        "id": "references-gbt7714-2015-txt",
+        "path": "examples/demo-case/output/references.gbt7714-2015.txt",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "c87c0b4bc99d4be40c11377508c95e0296b03c44ee6a553b6e43cbd993c1c135",
+        "bytes": 7785
+      },
+      {
+        "id": "related-work-groups-md",
+        "path": "examples/demo-case/output/related-work.groups.md",
+        "type": "table",
+        "format": "txt",
+        "checksum_sha256": "b6f12e2d5b32ed299272570e222928c6c5e8f3769924cda1fad771104bf0116c",
+        "bytes": 1439
+      },
+      {
+        "id": "related-work-groups-json",
+        "path": "examples/demo-case/output/related-work.groups.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "33f0beb9a1dc3752c97910d3ddbc3cd446ef7cf6ffc3e342487a24029f5187ba",
+        "bytes": 2926
+      },
+      {
+        "id": "evidence-map-json",
+        "path": "examples/demo-case/output/evidence-map.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "7eb7bd363d64da2ee5285fa194752a8da8d5dc09a52dfef8f0398d0c169cdf4b",
+        "bytes": 21876
+      },
+      {
+        "id": "citation-map-json",
+        "path": "examples/demo-case/output/citation-map.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "f0d681344d3a7f109b684428d1c498c74a85d6861e67bb45e4932d68f52f046d",
+        "bytes": 5413
+      },
+      {
+        "id": "uncertainty-json",
+        "path": "examples/demo-case/output/uncertainty.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "490b17369048b7e809b69ab81c83b18474522c063c8716365745188821f51159",
+        "bytes": 965
+      },
+      {
+        "id": "change-log-json",
+        "path": "examples/demo-case/output/change-log.json",
+        "type": "log",
+        "format": "json",
+        "checksum_sha256": "81bdb9abbc3133c4f445744438172d12ff49eb9dd5b515e4d43e2882c223b808",
+        "bytes": 299
+      },
+      {
+        "id": "qa-report-json",
+        "path": "examples/demo-case/output/qa-report.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "dc7ef8a2e8c97f5fe4b18278e373a16fc80bc7447c0e3ab5007508d6b4d8f1bb",
+        "bytes": 2435
+      },
+      {
+        "id": "run-log",
+        "path": "results/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "aae243446a0304767fc995cc28a8d84c23d5e16ba70063414a14d856308a85f8",
+        "bytes": 122
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "four-section draft with contiguous GB/T numbering",
+      "type": "data",
+      "produced_by": [
+        "introduction-draft-md"
+      ],
+      "comparison_method": "exact_match",
+      "reference": "examples/demo-case/output/introduction.draft.md"
+    },
+    {
+      "name": "audit 20 checks 0 error",
+      "type": "metric",
+      "produced_by": [
+        "qa-report-json"
+      ],
+      "comparison_method": "exact_match",
+      "expected_value": {
+        "checks": 20,
+        "errors": 0
+      }
+    },
+    {
+      "name": "grouping partitions library",
+      "type": "table",
+      "produced_by": [
+        "related-work-groups-json"
+      ],
+      "comparison_method": "exact_match",
+      "expected_value": {
+        "groups": 4,
+        "members": 37,
+        "ungrouped": 2
+      }
+    },
+    {
+      "name": "gap locators roundtrip",
+      "type": "metric",
+      "produced_by": [
+        "introduction-draft-md"
+      ],
+      "comparison_method": "exact_match",
+      "expected_value": {
+        "gap_quotes": 3,
+        "resolve": true
+      }
+    }
+  ],
+  "skills_used": [
+    {
+      "skill_id": "paper-intro-related-work-writer",
+      "version": "1.0.0",
+      "parameters": {
+        "style": "gbt7714-2015",
+        "routes": 4,
+        "keyed_for_ambiguous": true
+      }
+    }
+  ],
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 21
+  },
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "environment": {
+    "python_version": "3.12",
+    "dependencies": "stdlib-only",
+    "docker_image": "python:3.12-slim",
+    "estimated_runtime_minutes": 0.05,
+    "gpu_required": false
+  },
+  "data_sources": [
+    {
+      "name": "Frontiers in Chemistry 2026 review (Europe PMC PMC13576254)",
+      "path": "examples/demo-case/input/manuscript.md",
+      "license": "CC BY 4.0",
+      "uri": "https://europepmc.org/article/PMC/PMC13576254",
+      "checksum": "c3507bec04604afffe7dfc4f66c77726d06707f6ebe9a60ac884c05f6b7e89de",
+      "size_bytes": 49468
+    },
+    {
+      "name": "Crossref/Europe PMC metadata for 39 cited works",
+      "path": "examples/demo-case/input/library.bib",
+      "license": "metadata, CC0",
+      "uri": "https://api.crossref.org",
+      "checksum": "71345b46f86bc701a9e951e00fbc4e5fc043f7490d3f0e1d3821b3d64bee4d90",
+      "size_bytes": 24297
+    }
+  ],
+  "provenance": {
+    "platform": "playground",
+    "created_by": "agent",
+    "toolchain": "WorkBuddy + DeepSeek-V4.1-Flash",
+    "imported_from": "product-arena-04-4b82ad21"
+  },
+  "handoff": {
+    "status": "complete",
+    "hypothesis": "引言写作的可核验性不在于写得漂亮，而在于每句话都能被审计回放：断言要么绑引用、要么绑 locator、要么显式降级为 judgment；无凭据的断言句在渲染前丢弃，比写进正文再标注便宜得多。",
+    "next_suggestion": "让 LLM 在管线草稿基础上改写措辞（保持 markers 与 locators 不动），再由同一审计校验改写后的稿子——检验'改写不破坏绑定'这一更强性质；或接入 DOI 注册机构联网核验元数据。",
+    "modality_notes": {
+      "skills": "scripts/ 16 模块 + assets/styles.json，纯标准库",
+      "execution": "results/run.log 为一次真实运行，exit 0",
+      "trace": "trace/trace.jsonl 21 步，含 2 个 decision 步",
+      "characterization": "characterization.json 按四个考察点给出对照值"
+    }
+  }
+}

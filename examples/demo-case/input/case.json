@@ -1,0 +1,119 @@
+{
+ "case_id": "demo-intro-chalcone-2026",
+ "task": "Draft the Introduction and Related Work sections (research background, grouped related work, research gap, contributions) for a planned unified green-metric benchmark of Claisen-Schmidt chalcone routes, strictly from manuscript.md facts and library.bib metadata.",
+ "style": "gbt7714-2015",
+ "citation_system": "numeric",
+ "language": "en",
+ "group_dimension": "method route",
+ "routes": [
+  {
+   "id": "grp-activation",
+   "label": "Catalytic and activation routes",
+   "dimension": "how the reaction is driven",
+   "any_of": [
+    "catalys",
+    "claisen.schmidt",
+    "ultrasound",
+    "microwave",
+    "flow chemistry",
+    "micromixer",
+    "microflow",
+    "zeolite",
+    "amberlyst",
+    "magnesium oxide",
+    "self-optimiz",
+    "condensation",
+    "synthesis method"
+   ]
+  },
+  {
+   "id": "grp-media",
+   "label": "Alternative reaction media",
+   "dimension": "what medium is used",
+   "any_of": [
+    "deep eutectic",
+    "ionic liquid",
+    "micellar",
+    "solvent-free",
+    "solvent free",
+    "aqueous"
+   ]
+  },
+  {
+   "id": "grp-metrics",
+   "label": "Green metrics and assessment tools",
+   "dimension": "what is measured",
+   "any_of": [
+    "metric",
+    "E-factor",
+    "process mass intensity",
+    "atom economy",
+    "EcoScale",
+    "reaction mass",
+    "solvent selection guide",
+    "green chemistry",
+    "yardstick",
+    "holistic approach",
+    "tutorial review"
+   ]
+  },
+  {
+   "id": "grp-bioactivity",
+   "label": "Biological activity and applications",
+   "dimension": "what is applied",
+   "any_of": [
+    "activities",
+    "activity",
+    "evaluation",
+    "antiviral",
+    "antifungal",
+    "antidiabetic",
+    "anthelmintic",
+    "inhibitor",
+    "analogues",
+    "hybrids",
+    "scaffolds",
+    "structure.activity"
+   ]
+  }
+ ],
+ "contributions": [
+  {
+   "text": "Consolidate the scattered metric definitions (RME, PMI, E-factor, SEC) into one comparable reporting template.",
+   "evidence": [
+    "src-manuscript/b0007@2956-3224",
+    "src-manuscript/b0010@4982-5162"
+   ]
+  },
+  {
+   "text": "Benchmark solvent-free, micellar, deep-eutectic, catalytic and microwave routes of the Claisen-Schmidt condensation under a single metric set.",
+   "evidence": [
+    "src-manuscript/b0006@1589-2143",
+    "src-manuscript/b0039@20443-20553"
+   ]
+  },
+  {
+   "text": "Publish energy-consumption data alongside each route to close the standardisation gap the review reports.",
+   "evidence": [
+    "src-manuscript/b0015@8695-9018",
+    "src-manuscript/b0016@9020-9101"
+   ]
+  }
+ ],
+ "inputs": {
+  "manuscript": "manuscript.md",
+  "library": "library.bib",
+  "corpus_manifest": "corpus-manifest.json"
+ },
+ "output_contract": [
+  "manuscript",
+  "related_work_groups",
+  "evidence_map",
+  "citation_map",
+  "contribution_map",
+  "verification",
+  "uncertainty",
+  "change_log",
+  "qa_report"
+ ]
+}

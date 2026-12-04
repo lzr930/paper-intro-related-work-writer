@@ -1,0 +1,81 @@
+# 运行时契约：这个技能在什么环境里、被怎么调用、产出什么
+# 由 scripts/run_all.py 实现；src/reproduce.py 会校验这里声明的限额。
+
+runtime:
+  language: python
+  version: ">=3.9"
+  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile 与 requirements.txt
+  network: false                # 全程离线：不联网核验元数据
+  optional:
+    - render.docx               # 直写 OOXML，不用 python-docx
+    - render.html               # 内嵌 CSS，可直接双击预览
+
+entrypoint:
+  command: >-
+    python scripts/run_all.py
+    --input {input}
+    --work {work}
+    --out {output}
+  inputs:
+    - {input}/case.json                 # case_id / style / routes / contributions
+    - {input}/task.md                   # 可选：任务说明
+    - {input}/manuscript.(md|txt|tex|pdf)   # 事实底稿
+    - {input}/library.(bib|ris|json|txt)    # 文献库
+  work: {work}
+  outputs: {output}
+  exit_codes:
+    0: 可用结果（warning 不影响）
+    1: 审计存在 error，result.json 的 status 为 partial
+    2: 输入缺失
+    3: 输入不可读
+
+verify:
+  command: python scripts/selfcheck.py --input {input} --work {work} --out {output}
+  expect: "17/17 checks passed"       # 审计重放一致 + 14 个篡改负例
+package_check:
+  command: python src/reproduce.py
+  expect: "11/11 rows passed"         # 预算 / 语法 / 两次运行一致 / 示例一致 / docx
+trace:
+  command: python src/write_trace.py
+  writes: trace/trace.jsonl, results/run.log
+
+budget:
+  requests: 64          # 平台限额
+  wall_seconds: 900
+  tokens: 16384
+  actual:
+    requests: 0         # 离线，无网络调用
+    wall_seconds: 0.3   # 示例案例
+    files: 13           # 交付产物数
+
+limits:
+  files: 50             # 技能资源文件数（不含示例产物）
+  file_bytes: 512000
+  total_bytes: 2097152
+  measured:
+    resources: 27
+    total_kb: 359
+
+artifacts:
+  - introduction.draft.md       # 四小节草稿（GB/T 7714-2015 上标编号）
+  - introduction.draft.docx     # Word 版本（真实上标）
+  - introduction.draft.html     # 渲染预览
+  - references.<style>.txt      # 文末参考文献表
+  - related-work.groups.md      # 分组比较表（可读）
+  - related-work.groups.json    # 分组 + 逐组比较行
+  - evidence-map.json           # 逐句：tag / 支撑文献 / 覆盖分 / locator
+  - citation-map.json           # 逐槽：记录、状态、所在句
+  - uncertainty.json            # 丢弃句 + 未分组记录 + limits
+  - change-log.json             # 输入哈希与改动说明
+  - qa-report.json              # 20 项审计明细
+  - result.json                 # 汇总（含 qa 与 outputs 哈希）
+  - SHA256SUMS                  # 全部产物的哈希
+
+styles:
+  - gbt7714-2015
+  - apa-7
+  - vancouver
+
+inputs:
+  manuscript_formats: [markdown, latex, text, pdf]
+  library_formats: [bibtex, ris, csl-json, plain-numbered]

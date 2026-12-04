@@ -1,0 +1,355 @@
+{
+ "rows": [
+  {
+   "slot_id": "c001",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0006"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c002",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0037"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c003",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0039"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c004",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0009"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c005",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0008"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c006",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0015"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c007",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0028"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c008",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0026"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c009",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0032"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c010",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0027"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c011",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0031"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c012",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0004"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c013",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0014"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c014",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0010"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c015",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0018"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c016",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0019"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c017",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0021"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c018",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0030"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c019",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0033"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c020",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0007"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c021",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0024"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c022",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0006"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c023",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0003"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c024",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0005"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c025",
+   "kind": "keyed",
+   "sentence": null,
+   "records": [
+    "rec-0029"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c026",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0034"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c027",
+   "kind": "keyed",
+   "sentence": null,
+   "records": [
+    "rec-0038"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c028",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0017"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c029",
+   "kind": "keyed",
+   "sentence": null,
+   "records": [
+    "rec-0012"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c030",
+   "kind": "keyed",
+   "sentence": null,
+   "records": [
+    "rec-0013"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c031",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0002"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c032",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0036"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c033",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0011"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c034",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0020"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c035",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0016"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c036",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0022"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c037",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0023"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c038",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0035"
+   ],
+   "status": "resolved"
+  },
+  {
+   "slot_id": "c039",
+   "kind": "author_year",
+   "sentence": null,
+   "records": [
+    "rec-0037"
+   ],
+   "status": "resolved"
+  }
+ ]
+}

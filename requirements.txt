@@ -1,0 +1,4 @@
+# 本技能不依赖任何第三方包。
+# 运行时只用 Python 标准库（json, re, os, zipfile, xml, argparse, hashlib, unicodedata, math）。
+# .docx 由 zipfile + XML 直写 OOXML 生成，因此不需要 python-docx。
+# 这个文件存在是为了让"没有依赖"这件事变得可检查，而不是省略。

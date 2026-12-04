@@ -1,0 +1,65 @@
+{
+  "case_id": "demo-greemetrics-2026",
+  "papers": [
+    {
+      "source_id": "src-review",
+      "title": "Green metrics in chalcone synthesis via Claisen-Schmidt condensation: a critical mini review",
+      "authors": [
+        "Pamela Mendioroz",
+        "M Julia Castro",
+        "Vanina Estrada",
+        "Darío C Gerbino"
+      ],
+      "journal": "Frontiers in Chemistry",
+      "year": 2026,
+      "doi": "10.3389/fchem.2026.1909081",
+      "pmcid": "PMC13576254",
+      "pmid": "42746499",
+      "license": "CC BY 4.0",
+      "license_text": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the ",
+      "retrieved_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13576254/fullTextXML",
+      "sha256": "c3507bec04604afffe7dfc4f66c77726d06707f6ebe9a60ac884c05f6b7e89de",
+      "role": "manuscript + reference library (the article's own 39 cited works)",
+      "reference_metadata": "Crossref REST API per DOI; two entries fell back to the article's own citation string and are marked metadata_source=citation_string"
+    }
+  ],
+  "library": {
+    "file": "library.bib",
+    "records": 39,
+    "duplicates_injected": 2,
+    "order": "sorted by title length, deliberately not citation order"
+  },
+  "injected_defects": [
+    {
+      "kind": "citation_lost",
+      "count": 3,
+      "description": "the only citation of the sentence was removed; the claim is left unsupported"
+    },
+    {
+      "kind": "citation_lost_partial",
+      "count": 2,
+      "description": "one reference was removed from a multi-reference group; the sentence still has citations"
+    },
+    {
+      "kind": "year_mismatch",
+      "count": 1,
+      "description": "the year in the display text was shifted by +10 relative to the record"
+    },
+    {
+      "kind": "unresolvable_citation",
+      "count": 1,
+      "description": "the display text names an author that appears nowhere in the library"
+    },
+    {
+      "kind": "topical_mismatch",
+      "count": 2,
+      "description": "the citation resolves to a real record that is unrelated to the claim"
+    },
+    {
+      "kind": "duplicate",
+      "count": 2,
+      "description": "same DOI with different formatting; and a preprint form with its own DOI"
+    }
+  ],
+  "licence_note": "Manuscript text and reference metadata are reused under CC BY 4.0 with attribution to the original article. No text was written by the tool."
+}

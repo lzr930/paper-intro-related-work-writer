@@ -1,0 +1,680 @@
+{
+ "entries": [
+  {
+   "section": "background",
+   "role": "groundwork",
+   "tag": "sourced",
+   "cites": [
+    "rec-0006"
+   ],
+   "sentence": "Trost (1991) laid early groundwork on The Atom Economy-A Search for Synthetic Efficiency.",
+   "support_record": "rec-0006",
+   "support_score": 0.945,
+   "support_scope": "record title"
+  },
+  {
+   "section": "background",
+   "role": "recent extension",
+   "tag": "sourced",
+   "cites": [
+    "rec-0037"
+   ],
+   "sentence": "Alidmat et al. (2026) most recently reported Chalcones: multifunctional scaffolds bridging synthesis, structure-activity relationships, and therapeutic applications: a review.",
+   "support_record": "rec-0037",
+   "support_score": 0.896,
+   "support_scope": "record title"
+  },
+  {
+   "section": "background",
+   "role": "scope statement",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "The sections below group this literature by method route rather than chronology, so that competing choices can be read side by side.",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "group heading",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "Within the how the reaction is driven dimension, the grouped work compares as follows.",
+   "group": "grp-activation",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0039"
+   ],
+   "sentence": "Climent et al. (1995) reported on Base Catalysis for Fine Chemicals Production: Claisen-Schmidt Condensation on Zeolites and Hydrotalcites for the Production of Chalcones and Flavanones of Pharmaceutical Interest in Journal of Catalysis.",
+   "group": "grp-activation",
+   "support_record": "rec-0039",
+   "support_score": 0.905,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0009"
+   ],
+   "sentence": "Welton (1999) reported on Room-Temperature Ionic Liquids. Solvents for Synthesis and Catalysis in Chemical Reviews.",
+   "group": "grp-activation",
+   "support_record": "rec-0009",
+   "support_score": 0.829,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0008"
+   ],
+   "sentence": "Hessel et al. (2005) reported on Micromixers-a review on passive and active mixing principles in Chemical Engineering Science.",
+   "group": "grp-activation",
+   "support_record": "rec-0008",
+   "support_score": 0.707,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0015"
+   ],
+   "sentence": "Calvino et al. (2006) reported on Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones in Applied Surface Science.",
+   "group": "grp-activation",
+   "support_record": "rec-0015",
+   "support_score": 0.671,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0028"
+   ],
+   "sentence": "Shen et al. (2008) reported on Brønsted acidic ionic liquids as dual catalyst and solvent for environmentally friendly synthesis of chalcone in Journal of Molecular Catalysis A: Chemical.",
+   "group": "grp-activation",
+   "support_record": "rec-0028",
+   "support_score": 0.789,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0026"
+   ],
+   "sentence": "Qian et al. (2011) reported on Synthesis of Chalcones via Claisen-Schmidt Reaction Catalyzed by Sulfonic Acid-Functional Ionic Liquids in Industrial & Engineering Chemistry Research.",
+   "group": "grp-activation",
+   "support_record": "rec-0026",
+   "support_score": 0.758,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0032"
+   ],
+   "sentence": "Lahyani et al. (2013) reported on Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation in Ultrasonics Sonochemistry.",
+   "group": "grp-activation",
+   "support_record": "rec-0032",
+   "support_score": 0.89,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0027"
+   ],
+   "sentence": "Tiecco et al. (2016) reported on Carbon-carbon bond formation in acid deep eutectic solvent: chalcones synthesis via Claisen-Schmidt reaction in RSC Advances.",
+   "group": "grp-activation",
+   "support_record": "rec-0027",
+   "support_score": 0.868,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0031"
+   ],
+   "sentence": "Yang et al. (2016) reported on Hierarchical flowerlike magnesium oxide hollow spheres with extremely high surface area for adsorption and catalysis in Journal of Materials Chemistry A.",
+   "group": "grp-activation",
+   "support_record": "rec-0031",
+   "support_score": 0.83,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0004"
+   ],
+   "sentence": "Plutschack et al. (2017) reported on The Hitchhiker’s Guide to Flow Chemistry in Chemical Reviews.",
+   "group": "grp-activation",
+   "support_record": "rec-0004",
+   "support_score": 0.768,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0014"
+   ],
+   "sentence": "Yadav et al. (2020) reported on Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review in ChemistrySelect.",
+   "group": "grp-activation",
+   "support_record": "rec-0014",
+   "support_score": 0.805,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0010"
+   ],
+   "sentence": "Mulugeta (2022) reported on A Review of Synthesis Methods of Chalcones, Flavonoids, and Coumarins in Science Journal of Chemistry.",
+   "group": "grp-activation",
+   "support_record": "rec-0010",
+   "support_score": 0.89,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0018"
+   ],
+   "sentence": "Turani et al. (2024) reported on Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach in ChemMedChem.",
+   "group": "grp-activation",
+   "support_record": "rec-0018",
+   "support_score": 0.856,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0019"
+   ],
+   "sentence": "Adhi et al. (2024) reported on Comparative studies on thermal, microwave‐assisted, and ultrasound‐promoted preparations in Green chemical synthesis with microwaves and ultrasound.",
+   "group": "grp-activation",
+   "support_record": "rec-0019",
+   "support_score": 0.717,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0021"
+   ],
+   "sentence": "Dotta et al. (2025) reported on Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media in The Journal of Organic Chemistry.",
+   "group": "grp-activation",
+   "support_record": "rec-0021",
+   "support_score": 0.727,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0030"
+   ],
+   "sentence": "Pucihar et al. (2025) reported on Self-optimization of Claisen-Schmidt condensation in an automated microflow reaction system using machine learning in Computers & Chemical Engineering.",
+   "group": "grp-activation",
+   "support_record": "rec-0030",
+   "support_score": 0.892,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0033"
+   ],
+   "sentence": "Tedesco et al. (2026) reported on Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO in Green Chemistry.",
+   "group": "grp-activation",
+   "support_record": "rec-0033",
+   "support_score": 0.863,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "group heading",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "Within the what medium is used dimension, the grouped work compares as follows.",
+   "group": "grp-media",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0007"
+   ],
+   "sentence": "Smith et al. (2014) reported on Deep Eutectic Solvents (DESs) and Their Applications in Chemical Reviews.",
+   "group": "grp-media",
+   "support_record": "rec-0007",
+   "support_score": 0.661,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0024"
+   ],
+   "sentence": "Adnan et al. (2020) reported on Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach in Current Research in Green and Sustainable Chemistry.",
+   "group": "grp-media",
+   "support_record": "rec-0024",
+   "support_score": 0.771,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "group heading",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "Within the what is measured dimension, the grouped work compares as follows.",
+   "group": "grp-metrics",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0006"
+   ],
+   "sentence": "Trost (1991) reported on The Atom Economy-A Search for Synthetic Efficiency in Science.",
+   "group": "grp-metrics",
+   "support_record": "rec-0006",
+   "support_score": 0.835,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0003"
+   ],
+   "sentence": "Anastas et al. (1998) reported on Green Chemistry: Theory and Practice in New York.",
+   "group": "grp-metrics",
+   "support_record": "rec-0003",
+   "support_score": 0.495,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0005"
+   ],
+   "sentence": "Constable et al. (2002) reported on Metrics to ‘green’ chemistry-which are the best? in Green Chem.",
+   "group": "grp-metrics",
+   "support_record": "rec-0005",
+   "support_score": 0.69,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0029"
+   ],
+   "sentence": "Van Aken et al. \\cite{vanaken2006} reported on EcoScale, a semi-quantitative tool to select an organic preparation based on economical and ecological parameters in Beilstein Journal of Organic Chemistry.",
+   "group": "grp-metrics",
+   "support_record": "rec-0029",
+   "support_score": 0.881,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0034"
+   ],
+   "sentence": "Henderson et al. (2011) reported on Expanding GSK's solvent selection guide - embedding sustainability into solvent selection starting at medicinal chemistry in Green Chemistry.",
+   "group": "grp-metrics",
+   "support_record": "rec-0034",
+   "support_score": 0.881,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0038"
+   ],
+   "sentence": "Jimenez-Gonzalez et al. \\cite{jimenezgonzalez2011} reported on Using the Right Green Yardstick: Why Process Mass Intensity Is Used in the Pharmaceutical Industry To Drive More Sustainable Processes in Organic Process Research & Development.",
+   "group": "grp-metrics",
+   "support_record": "rec-0038",
+   "support_score": 0.692,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0017"
+   ],
+   "sentence": "McElroy et al. (2015) reported on Towards a holistic approach to metrics for the 21st century pharmaceutical industry in Green Chemistry.",
+   "group": "grp-metrics",
+   "support_record": "rec-0017",
+   "support_score": 0.858,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0012"
+   ],
+   "sentence": "Sheldon \\cite{sheldon2017} reported on The E factor 25 years on: the rise of green chemistry and sustainability in Green Chemistry.",
+   "group": "grp-metrics",
+   "support_record": "rec-0012",
+   "support_score": 0.807,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0013"
+   ],
+   "sentence": "Sheldon \\cite{sheldon2017a} reported on Metrics of Green Chemistry and Sustainability: Past, Present, and Future in ACS Sustainable Chemistry & Engineering.",
+   "group": "grp-metrics",
+   "support_record": "rec-0013",
+   "support_score": 0.751,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0002"
+   ],
+   "sentence": "Martínez et al. (2022) reported on Green Chemistry Metrics, A Review in Processes.",
+   "group": "grp-metrics",
+   "support_record": "rec-0002",
+   "support_score": 0.748,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0036"
+   ],
+   "sentence": "Kernaghan et al. (2024) reported on A tutorial review for research laboratories to support the vital path toward inherently sustainable and green synthetic chemistry in RSC Sustainability.",
+   "group": "grp-metrics",
+   "support_record": "rec-0036",
+   "support_score": 0.884,
+   "support_scope": "abstract"
+  },
+  {
+   "section": "related_work",
+   "role": "group heading",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "Within the what is applied dimension, the grouped work compares as follows.",
+   "group": "grp-bioactivity",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0011"
+   ],
+   "sentence": "Cheenpracha et al. (2006) reported on Anti-HIV-1 protease activity of compounds from Boesenbergia pandurata in Bioorganic & Medicinal Chemistry.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0011",
+   "support_score": 0.756,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0020"
+   ],
+   "sentence": "Enoki et al. (2007) reported on Antidiabetic Activities of Chalcones Isolated from a Japanese Herb, Angelica keiskei in Journal of Agricultural and Food Chemistry.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0020",
+   "support_score": 0.862,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0016"
+   ],
+   "sentence": "Romagnoli et al. (2008) reported on Design, synthesis, and biological evaluation of thiophene analogues of chalcones in Bioorganic & Medicinal Chemistry.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0016",
+   "support_score": 0.661,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0022"
+   ],
+   "sentence": "Chimenti et al. (2010) reported on A new series of flavones, thioflavones, and flavanones as selective monoamine oxidase-B inhibitors in Bioorganic & Medicinal Chemistry.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0022",
+   "support_score": 0.79,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0023"
+   ],
+   "sentence": "Sashidhara et al. (2010) reported on Synthesis and in vitro evaluation of novel coumarin-chalcone hybrids as potential anticancer agents in Bioorganic & Medicinal Chemistry Letters.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0023",
+   "support_score": 0.77,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0035"
+   ],
+   "sentence": "Godara et al. (2024) reported on Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study in Results in Chemistry.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0035",
+   "support_score": 0.877,
+   "support_scope": "title"
+  },
+  {
+   "section": "related_work",
+   "role": "member paraphrase",
+   "tag": "sourced",
+   "cites": [
+    "rec-0037"
+   ],
+   "sentence": "Alidmat et al. (2026) reported on Chalcones: multifunctional scaffolds bridging synthesis, structure-activity relationships, and therapeutic applications: a review in J. Chem. Rev. 8.",
+   "group": "grp-bioactivity",
+   "support_record": "rec-0037",
+   "support_score": 0.891,
+   "support_scope": "title"
+  },
+  {
+   "section": "gap",
+   "role": "gap lead",
+   "tag": "judgment",
+   "cites": [],
+   "sentence": "Across the routes above, the fact base itself flags recurring deficits in 29 places; the ones quoted here anchor the gap this work targets.",
+   "cues": [
+    "remains",
+    "limitation",
+    "limitation"
+   ],
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "gap",
+   "role": "limitation quote",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "The material states it directly: \"The Claisen–Schmidt condensation remains the most widely employed synthetic route to chalcones, typically involving base-catalyzed aldol condensation between acetophenone derivatives and aromatic …\" src-manuscript/b0005@1009-1215.",
+   "locator": "src-manuscript/b0005@1009-1215",
+   "cue": "remains",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "gap",
+   "role": "limitation quote",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "The material states it directly: \"These limitations have driven the search for more sustainable alternatives in accordance with the principles of green chemistry.\" src-manuscript/b0005@1459-1587.",
+   "locator": "src-manuscript/b0005@1459-1587",
+   "cue": "limitation",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "gap",
+   "role": "limitation quote",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "The material states it directly: \"A major limitation in the current literature is the lack of standardized frameworks for assessing and reporting sustainability.\" src-manuscript/b0007@2607-2734.",
+   "locator": "src-manuscript/b0007@2607-2734",
+   "cue": "limitation",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "contributions",
+   "role": "contribution statement",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "Consolidate the scattered metric definitions (RME, PMI, E-factor, SEC) into one comparable reporting template Evidence: src-manuscript/b0007@2956-3224; src-manuscript/b0010@4982-5162.",
+   "evidence": [
+    "src-manuscript/b0007@2956-3224",
+    "src-manuscript/b0010@4982-5162"
+   ],
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "contributions",
+   "role": "contribution statement",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "Benchmark solvent-free, micellar, deep-eutectic, catalytic and microwave routes of the Claisen-Schmidt condensation under a single metric set Evidence: src-manuscript/b0006@1589-2143; src-manuscript/b0039@20443-20553.",
+   "evidence": [
+    "src-manuscript/b0006@1589-2143",
+    "src-manuscript/b0039@20443-20553"
+   ],
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "contributions",
+   "role": "contribution statement",
+   "tag": "sourced",
+   "cites": [],
+   "sentence": "Publish energy-consumption data alongside each route to close the standardisation gap the review reports Evidence: src-manuscript/b0015@8695-9018; src-manuscript/b0016@9020-9101.",
+   "evidence": [
+    "src-manuscript/b0015@8695-9018",
+    "src-manuscript/b0016@9020-9101"
+   ],
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null
+  },
+  {
+   "section": "related_work",
+   "role": "section intro",
+   "tag": "needs_review",
+   "cites": [],
+   "sentence": "The grouped comparison below follows one dimension per group; members are listed oldest first.",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null,
+   "dropped": true
+  }
+ ],
+ "dropped": [
+  {
+   "section": "related_work",
+   "role": "section intro",
+   "tag": "needs_review",
+   "cites": [],
+   "sentence": "The grouped comparison below follows one dimension per group; members are listed oldest first.",
+   "support_record": null,
+   "support_score": null,
+   "support_scope": null,
+   "dropped": true
+  }
+ ]
+}

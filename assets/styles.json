@@ -1,0 +1,268 @@
+{
+  "version": "1.0",
+  "note": "Rendering rules per target style. `audit` regexes are applied to every rendered entry by scripts/audit.py, so a style is only 'supported' if its output can be checked mechanically.",
+  "styles": [
+    {
+      "id": "gbt7714-2015",
+      "label": "GB/T 7714—2015 顺序编码制",
+      "system": "numeric",
+      "language_note": "适用于中英文混排；英文条目作者姓氏全大写、名用首字母缩写。",
+      "marker": {
+        "template": "[{numbers}]",
+        "separator": ",",
+        "range": "-",
+        "superscript": true,
+        "before_punctuation": true
+      },
+      "authors": {
+        "form": "family-initials-upper",
+        "max": 3,
+        "separator": ", ",
+        "etal_sep": ", ",
+        "etal_en": "et al.",
+        "etal_zh": "等",
+        "anonymous": "Anon."
+      },
+      "doi": "DOI:{doi}.",
+      "bibliography_heading": "References",
+      "required": {
+        "article": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "book": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "incollection": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "inproceedings": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "phdthesis": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "techreport": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "unpublished": [
+          "authors",
+          "title",
+          "year"
+        ],
+        "web": [
+          "authors",
+          "title",
+          "url"
+        ],
+        "misc": [
+          "authors",
+          "title",
+          "year"
+        ]
+      },
+      "audit": {
+        "article": "^\\[\\d+\\] [^.]+\\. .+\\[J\\]\\. .+, (?:19|20)\\d{2}[,:] .+\\.$",
+        "book": "^\\[\\d+\\] [^.]+\\. .+\\[M\\]\\. .+, (?:19|20)\\d{2}\\.$",
+        "incollection": "^\\[\\d+\\] [^.]+\\. .+\\[M\\]\\. .+, (?:19|20)\\d{2}[,:] .+\\.$",
+        "inproceedings": "^\\[\\d+\\] [^.]+\\. .+\\[C\\]\\. .+, (?:19|20)\\d{2}[,:] .+\\.$",
+        "phdthesis": "^\\[\\d+\\] [^.]+\\. .+\\[D\\]\\. .+, (?:19|20)\\d{2}\\.$",
+        "techreport": "^\\[\\d+\\] [^.]+\\. .+\\[R\\]\\. .+, (?:19|20)\\d{2}\\.$",
+        "unpublished": "^\\[\\d+\\] [^.]+\\. .+\\[Z\\]\\. .+, (?:19|20)\\d{2}[,:] .+\\.$",
+        "misc": "^\\[\\d+\\] [^.]+\\. .+\\[Z\\]\\. .+, (?:19|20)\\d{2}[,:] .+\\.$",
+        "web": "^\\[\\d+\\] [^.]+\\. .+\\[EB/OL\\]\\. .+\\.$"
+      }
+    },
+    {
+      "id": "apa-7",
+      "label": "APA 7th (author-date)",
+      "system": "author_date",
+      "marker": {
+        "template": "({numbers})",
+        "separator": "; ",
+        "range": "-",
+        "superscript": false,
+        "before_punctuation": false
+      },
+      "authors": {
+        "form": "family-comma-initials",
+        "max": 20,
+        "separator": ", ",
+        "etal_sep": ", ",
+        "etal_en": "et al.",
+        "etal_zh": "等",
+        "anonymous": "Anon."
+      },
+      "doi": "https://doi.org/{doi}",
+      "bibliography_heading": "References",
+      "required": {
+        "article": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "book": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "incollection": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "inproceedings": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "phdthesis": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "techreport": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "unpublished": [
+          "authors",
+          "title",
+          "year"
+        ],
+        "web": [
+          "authors",
+          "title",
+          "url"
+        ],
+        "misc": [
+          "authors",
+          "title",
+          "year"
+        ]
+      },
+      "audit": {
+        "article": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\. .+, .+\\.",
+        "book": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\.",
+        "incollection": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\. In .+",
+        "inproceedings": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\. In .+",
+        "phdthesis": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\.",
+        "techreport": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\.",
+        "unpublished": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\.",
+        "misc": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+\\.",
+        "web": "^.+, .+ \\((?:19|20)\\d{2}\\)\\. .+"
+      }
+    },
+    {
+      "id": "vancouver",
+      "label": "Vancouver (numeric)",
+      "system": "numeric",
+      "marker": {
+        "template": "[{numbers}]",
+        "separator": ",",
+        "range": "-",
+        "superscript": false,
+        "before_punctuation": true
+      },
+      "authors": {
+        "form": "family-initials",
+        "max": 6,
+        "separator": ", ",
+        "etal_sep": ", ",
+        "etal_en": "et al.",
+        "etal_zh": "等",
+        "anonymous": "Anon"
+      },
+      "doi": "doi:{doi}.",
+      "bibliography_heading": "References",
+      "required": {
+        "article": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "book": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "incollection": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "inproceedings": [
+          "authors",
+          "title",
+          "container",
+          "year"
+        ],
+        "phdthesis": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "techreport": [
+          "authors",
+          "title",
+          "publisher",
+          "year"
+        ],
+        "unpublished": [
+          "authors",
+          "title",
+          "year"
+        ],
+        "web": [
+          "authors",
+          "title",
+          "url"
+        ],
+        "misc": [
+          "authors",
+          "title",
+          "year"
+        ]
+      },
+      "audit": {
+        "article": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2};",
+        "book": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}\\.",
+        "incollection": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "inproceedings": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "phdthesis": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "techreport": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "unpublished": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "misc": "^\\d+\\. .+\\. .+\\. .+\\. (?:19|20)\\d{2}",
+        "web": "^\\d+\\. .+\\. .+\\. .+"
+      }
+    }
+  ]
+}

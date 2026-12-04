@@ -1,0 +1,903 @@
+{
+  "case_id": "demo-greemetrics-2026",
+  "library_records": 39,
+  "citations": [
+    {
+      "gt_id": "gt-001",
+      "block_index": 0,
+      "sentence_index": 0,
+      "sentence": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Enoki et al., 2007; Godara et al., 2024; Turani et al., 2024).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B6"
+      ],
+      "expected_keys": [
+        "cheenpracha2006"
+      ],
+      "original_display": "Cheenpracha et al., 2006"
+    },
+    {
+      "gt_id": "gt-002",
+      "block_index": 0,
+      "sentence_index": 0,
+      "sentence": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Enoki et al., 2007; Godara et al., 2024; Turani et al., 2024).",
+      "item_index": 1,
+      "state": "deleted",
+      "defect": "deleted",
+      "expected_rids": [
+        "B11"
+      ],
+      "expected_keys": [
+        "enoki2007"
+      ],
+      "original_display": "Enoki et al., 2007"
+    },
+    {
+      "gt_id": "gt-003",
+      "block_index": 0,
+      "sentence_index": 0,
+      "sentence": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Enoki et al., 2007; Godara et al., 2024; Turani et al., 2024).",
+      "item_index": 2,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B12"
+      ],
+      "expected_keys": [
+        "godara2024"
+      ],
+      "original_display": "Godara et al., 2024"
+    },
+    {
+      "gt_id": "gt-004",
+      "block_index": 0,
+      "sentence_index": 0,
+      "sentence": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Enoki et al., 2007; Godara et al., 2024; Turani et al., 2024).",
+      "item_index": 3,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B35"
+      ],
+      "expected_keys": [
+        "turani2024"
+      ],
+      "original_display": "Turani et al., 2024"
+    },
+    {
+      "gt_id": "gt-005",
+      "block_index": 0,
+      "sentence_index": 1,
+      "sentence": "Their structural simplicity, combined with pharmacological potential, has positioned them as privileged scaffolds in medicinal chemistry and as key intermediates in the synthesis of flavonoids and other bioactive molecules (Alidmat et al., 2026).",
+      "item_index": 0,
+      "state": "deleted",
+      "defect": "deleted",
+      "expected_rids": [
+        "B3"
+      ],
+      "expected_keys": [
+        "alidmat2026"
+      ],
+      "original_display": "Alidmat et al., 2026"
+    },
+    {
+      "gt_id": "gt-006",
+      "block_index": 0,
+      "sentence_index": 2,
+      "sentence": "In addition, several chalcone derivatives have shown relevant enzyme inhibitory properties, including monoamine oxidase inhibition and other biologically relevant targets (Chimenti et al., 2010; Romagnoli et al., 2008; Sashidhara et al., 2010).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B7"
+      ],
+      "expected_keys": [
+        "chimenti2010"
+      ],
+      "original_display": "Chimenti et al., 2010"
+    },
+    {
+      "gt_id": "gt-007",
+      "block_index": 0,
+      "sentence_index": 2,
+      "sentence": "In addition, several chalcone derivatives have shown relevant enzyme inhibitory properties, including monoamine oxidase inhibition and other biologically relevant targets (Chimenti et al., 2010; Romagnoli et al., 2008; Sashidhara et al., 2010).",
+      "item_index": 1,
+      "state": "deleted",
+      "defect": "deleted",
+      "expected_rids": [
+        "B26"
+      ],
+      "expected_keys": [
+        "romagnoli2008"
+      ],
+      "original_display": "Romagnoli et al., 2008"
+    },
+    {
+      "gt_id": "gt-008",
+      "block_index": 0,
+      "sentence_index": 2,
+      "sentence": "In addition, several chalcone derivatives have shown relevant enzyme inhibitory properties, including monoamine oxidase inhibition and other biologically relevant targets (Chimenti et al., 2010; Romagnoli et al., 2008; Sashidhara et al., 2010).",
+      "item_index": 2,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B27"
+      ],
+      "expected_keys": [
+        "sashidhara2010"
+      ],
+      "original_display": "Sashidhara et al., 2010"
+    },
+    {
+      "gt_id": "gt-009",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": "wrong_ref",
+      "expected_rids": [
+        "B12"
+      ],
+      "expected_keys": [
+        "godara2024"
+      ],
+      "original_display": "Adnan et al., 2020"
+    },
+    {
+      "gt_id": "gt-010",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B10"
+      ],
+      "expected_keys": [
+        "dotta2025"
+      ],
+      "original_display": "Dotta et al., 2025"
+    },
+    {
+      "gt_id": "gt-011",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 2,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B17"
+      ],
+      "expected_keys": [
+        "lahyani2013"
+      ],
+      "original_display": "Lahyani et al., 2013"
+    },
+    {
+      "gt_id": "gt-012",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 3,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B25"
+      ],
+      "expected_keys": [
+        "qian2011"
+      ],
+      "original_display": "Qian et al., 2011"
+    },
+    {
+      "gt_id": "gt-013",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 4,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B30"
+      ],
+      "expected_keys": [
+        "shen2008"
+      ],
+      "original_display": "Shen et al., 2008"
+    },
+    {
+      "gt_id": "gt-014",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 5,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B32"
+      ],
+      "expected_keys": [
+        "tedesco2026"
+      ],
+      "original_display": "Tedesco et al., 2026"
+    },
+    {
+      "gt_id": "gt-015",
+      "block_index": 2,
+      "sentence_index": 0,
+      "sentence": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Adnan et al., 2020; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+      "item_index": 6,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-016",
+      "block_index": 3,
+      "sentence_index": 3,
+      "sentence": "Moreover, energy consumption, especially in intensified processes, is rarely quantified despite its critical contribution to overall process sustainability (Adhi et al., 2024).",
+      "item_index": 0,
+      "state": "present",
+      "defect": "year_shifted",
+      "expected_rids": [
+        "B1"
+      ],
+      "expected_keys": [
+        "adhi2024"
+      ],
+      "original_display": "Adhi et al., 2024"
+    },
+    {
+      "gt_id": "gt-017",
+      "block_index": 4,
+      "sentence_index": 2,
+      "sentence": "To facilitate direct comparison between conventional and sustainable approaches, a representative homogeneous Claisen–Schmidt protocol was selected as a benchmark, and its green chemistry metrics were calculated using the same methodological assumptions applied to the sustainable methodologies discussed herein (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Organic Syntheses, 1922"
+    },
+    {
+      "gt_id": "gt-018",
+      "block_index": 4,
+      "sentence_index": 2,
+      "sentence": "To facilitate direct comparison between conventional and sustainable approaches, a representative homogeneous Claisen–Schmidt protocol was selected as a benchmark, and its green chemistry metrics were calculated using the same methodological assumptions applied to the sustainable methodologies discussed herein (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-019",
+      "block_index": 4,
+      "sentence_index": 4,
+      "sentence": "Ultimately, this study aims to contribute to the development of more robust benchmarking practices and to support the rational design of greener synthetic strategies for the preparation of biologically relevant molecules, in line with the fundamental principles of green chemistry (Anastas and Warner, 1998).",
+      "item_index": 0,
+      "state": "deleted",
+      "defect": "deleted",
+      "expected_rids": [
+        "B4"
+      ],
+      "expected_keys": [
+        "anastas1998"
+      ],
+      "original_display": "Anastas and Warner, 1998"
+    },
+    {
+      "gt_id": "gt-020",
+      "block_index": 5,
+      "sentence_index": 2,
+      "sentence": "Among these, reaction mass efficiency, process mass intensity, and the E-factor are the most widely applied indicators in organic synthesis (Constable et al., 2002; Sheldon, 2018).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B9"
+      ],
+      "expected_keys": [
+        "constable2002"
+      ],
+      "original_display": "Constable et al., 2002"
+    },
+    {
+      "gt_id": "gt-021",
+      "block_index": 5,
+      "sentence_index": 2,
+      "sentence": "Among these, reaction mass efficiency, process mass intensity, and the E-factor are the most widely applied indicators in organic synthesis (Constable et al., 2002; Sheldon, 2018).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Sheldon, 2018"
+    },
+    {
+      "gt_id": "gt-022",
+      "block_index": 6,
+      "sentence_index": 1,
+      "sentence": "This metric provides insight into how effectively the starting materials are incorporated into the final product (Sheldon, 2018; Trost, 1991).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Sheldon, 2018"
+    },
+    {
+      "gt_id": "gt-023",
+      "block_index": 6,
+      "sentence_index": 1,
+      "sentence": "This metric provides insight into how effectively the starting materials are incorporated into the final product (Sheldon, 2018; Trost, 1991).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B34"
+      ],
+      "expected_keys": [
+        "trost1991"
+      ],
+      "original_display": "Trost, 1991"
+    },
+    {
+      "gt_id": "gt-024",
+      "block_index": 6,
+      "sentence_index": 2,
+      "sentence": "In contrast, PMI considers the total mass of all materials used in the process, including solvents, reagents, and auxiliary substances, relative to the mass of product obtained (Jiménez-González et al., 2011).",
+      "item_index": 0,
+      "state": "present",
+      "defect": "ghost_author",
+      "expected_rids": [
+        "B13"
+      ],
+      "expected_keys": [
+        "henderson2011"
+      ],
+      "original_display": "Jiménez-González et al., 2011"
+    },
+    {
+      "gt_id": "gt-025",
+      "block_index": 6,
+      "sentence_index": 4,
+      "sentence": "The E-factor, introduced by Sheldon, quantifies the amount of waste generated per unit mass of product and is particularly useful for benchmarking industrial and laboratory-scale processes (Sheldon, 2017).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B28",
+        "B29"
+      ],
+      "expected_keys": [
+        "sheldon2017",
+        "sheldon2017a"
+      ],
+      "original_display": "Sheldon, 2017"
+    },
+    {
+      "gt_id": "gt-026",
+      "block_index": 7,
+      "sentence_index": 3,
+      "sentence": "Similarly, the E-factor does not distinguish between different types of waste, thereby overlooking qualitative aspects such as toxicity or environmental persistence (Constable et al., 2002; Sheldon, 2018).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B9"
+      ],
+      "expected_keys": [
+        "constable2002"
+      ],
+      "original_display": "Constable et al., 2002"
+    },
+    {
+      "gt_id": "gt-027",
+      "block_index": 7,
+      "sentence_index": 3,
+      "sentence": "Similarly, the E-factor does not distinguish between different types of waste, thereby overlooking qualitative aspects such as toxicity or environmental persistence (Constable et al., 2002; Sheldon, 2018).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Sheldon, 2018"
+    },
+    {
+      "gt_id": "gt-028",
+      "block_index": 9,
+      "sentence_index": 0,
+      "sentence": "Although several more comprehensive sustainability assessment tools integrating environmental, safety, energy, and process-related criteria have also been proposed (Martínez et al., 2022; Van Aken et al., 2006), their application generally requires experimental information that is not consistently reported in the primary literature analyzed here.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B18"
+      ],
+      "expected_keys": [
+        "martnez2022"
+      ],
+      "original_display": "Martínez et al., 2022"
+    },
+    {
+      "gt_id": "gt-029",
+      "block_index": 9,
+      "sentence_index": 0,
+      "sentence": "Although several more comprehensive sustainability assessment tools integrating environmental, safety, energy, and process-related criteria have also been proposed (Martínez et al., 2022; Van Aken et al., 2006), their application generally requires experimental information that is not consistently reported in the primary literature analyzed here.",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B36"
+      ],
+      "expected_keys": [
+        "vanaken2006"
+      ],
+      "original_display": "Van Aken et al., 2006"
+    },
+    {
+      "gt_id": "gt-030",
+      "block_index": 9,
+      "sentence_index": 2,
+      "sentence": "From a practical standpoint, the routine reporting of standardized mass-based metrics following established calculation protocols, such as those proposed in the Green Chemistry Metrics Toolkit (McElroy et al., 2015), would represent an important first step toward a more comprehensive sustainability assessment.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B19"
+      ],
+      "expected_keys": [
+        "mcelroy2015"
+      ],
+      "original_display": "McElroy et al., 2015"
+    },
+    {
+      "gt_id": "gt-031",
+      "block_index": 10,
+      "sentence_index": 2,
+      "sentence": "Contrary to common assumptions, shorter reaction times do not necessarily translate into lower overall energy demand, and quantitative energy assessments remain relatively scarce in the literature (Adhi et al., 2024).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B1"
+      ],
+      "expected_keys": [
+        "adhi2024"
+      ],
+      "original_display": "Adhi et al., 2024"
+    },
+    {
+      "gt_id": "gt-032",
+      "block_index": 17,
+      "sentence_index": 1,
+      "sentence": "This transformation is typically carried out under homogeneous basic or acidic conditions, frequently employing strong bases in alcoholic solvents such as ethanol or methanol (Mulugeta, 2022).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B20"
+      ],
+      "expected_keys": [
+        "mulugeta2022"
+      ],
+      "original_display": "Mulugeta, 2022"
+    },
+    {
+      "gt_id": "gt-033",
+      "block_index": 17,
+      "sentence_index": 2,
+      "sentence": "Acid-catalyzed variants have also been reported using Brønsted acids such as HCl and p-toluenesulfonic acid, as well as Lewis acids including AlCl3, TiCl4, and BF3 (Lahyani et al., 2013; Narender and Reddy, 2007).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B17"
+      ],
+      "expected_keys": [
+        "lahyani2013"
+      ],
+      "original_display": "Lahyani et al., 2013"
+    },
+    {
+      "gt_id": "gt-034",
+      "block_index": 17,
+      "sentence_index": 2,
+      "sentence": "Acid-catalyzed variants have also been reported using Brønsted acids such as HCl and p-toluenesulfonic acid, as well as Lewis acids including AlCl3, TiCl4, and BF3 (Lahyani et al., 2013; Narender and Reddy, 2007).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Narender and Reddy, 2007"
+    },
+    {
+      "gt_id": "gt-035",
+      "block_index": 18,
+      "sentence_index": 1,
+      "sentence": "The benchmark protocol was based on the widely adopted KOH/ethanol procedure described in Organic Syntheses (1922), which remains one of the most representative laboratory methods for chalcone synthesis and has been recognized as a reference conventional methodology in recent critical reviews of green Claisen–Schmidt condensations (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Organic Syntheses, 1922"
+    },
+    {
+      "gt_id": "gt-036",
+      "block_index": 18,
+      "sentence_index": 1,
+      "sentence": "The benchmark protocol was based on the widely adopted KOH/ethanol procedure described in Organic Syntheses (1922), which remains one of the most representative laboratory methods for chalcone synthesis and has been recognized as a reference conventional methodology in recent critical reviews of green Claisen–Schmidt condensations (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-037",
+      "block_index": 21,
+      "sentence_index": 1,
+      "sentence": "Numerous heterogeneous catalysts have been reported for Claisen–Schmidt condensations, including layered double hydroxides (hydrotalcites), zeolites, hydroxyapatites, ion-exchange resins, and supported metal oxides (Climent et al., 1995; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B8"
+      ],
+      "expected_keys": [
+        "climent1995"
+      ],
+      "original_display": "Climent et al., 1995"
+    },
+    {
+      "gt_id": "gt-038",
+      "block_index": 21,
+      "sentence_index": 1,
+      "sentence": "Numerous heterogeneous catalysts have been reported for Claisen–Schmidt condensations, including layered double hydroxides (hydrotalcites), zeolites, hydroxyapatites, ion-exchange resins, and supported metal oxides (Climent et al., 1995; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-039",
+      "block_index": 24,
+      "sentence_index": 1,
+      "sentence": "A broad range of nanostructured catalysts has been investigated for Claisen–Schmidt condensations, including MgO, ZnO, TiO2, hydroxyapatite-based nanomaterials, magnetic Fe3O4-supported catalysts, and hierarchical porous MgO materials (Yadav and Wagh, 2020; Yang et al., 2016).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-040",
+      "block_index": 24,
+      "sentence_index": 1,
+      "sentence": "A broad range of nanostructured catalysts has been investigated for Claisen–Schmidt condensations, including MgO, ZnO, TiO2, hydroxyapatite-based nanomaterials, magnetic Fe3O4-supported catalysts, and hierarchical porous MgO materials (Yadav and Wagh, 2020; Yang et al., 2016).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B39"
+      ],
+      "expected_keys": [
+        "yang2016"
+      ],
+      "original_display": "Yang et al., 2016"
+    },
+    {
+      "gt_id": "gt-041",
+      "block_index": 29,
+      "sentence_index": 0,
+      "sentence": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Shen et al., 2008; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": "wrong_ref",
+      "expected_rids": [
+        "B1"
+      ],
+      "expected_keys": [
+        "adhi2024"
+      ],
+      "original_display": "Shen et al., 2008"
+    },
+    {
+      "gt_id": "gt-042",
+      "block_index": 29,
+      "sentence_index": 0,
+      "sentence": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Shen et al., 2008; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B31"
+      ],
+      "expected_keys": [
+        "smith2014"
+      ],
+      "original_display": "Smith et al., 2014"
+    },
+    {
+      "gt_id": "gt-043",
+      "block_index": 29,
+      "sentence_index": 0,
+      "sentence": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Shen et al., 2008; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+      "item_index": 2,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B37"
+      ],
+      "expected_keys": [
+        "welton1999"
+      ],
+      "original_display": "Welton, 1999"
+    },
+    {
+      "gt_id": "gt-044",
+      "block_index": 29,
+      "sentence_index": 0,
+      "sentence": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Shen et al., 2008; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+      "item_index": 3,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-045",
+      "block_index": 29,
+      "sentence_index": 1,
+      "sentence": "Representative examples of these alternative media include acidic DESs capable of promoting the condensation without additional catalysts (Tiecco et al., 2016) and sulfonic acid-functionalized ionic liquids that simultaneously act as solvent and Brønsted acid catalyst while allowing medium recycling (Qian et al., 2011).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B33"
+      ],
+      "expected_keys": [
+        "tiecco2016"
+      ],
+      "original_display": "Tiecco et al., 2016"
+    },
+    {
+      "gt_id": "gt-046",
+      "block_index": 29,
+      "sentence_index": 1,
+      "sentence": "Representative examples of these alternative media include acidic DESs capable of promoting the condensation without additional catalysts (Tiecco et al., 2016) and sulfonic acid-functionalized ionic liquids that simultaneously act as solvent and Brønsted acid catalyst while allowing medium recycling (Qian et al., 2011).",
+      "item_index": 0,
+      "state": "deleted",
+      "defect": "deleted",
+      "expected_rids": [
+        "B25"
+      ],
+      "expected_keys": [
+        "qian2011"
+      ],
+      "original_display": "Qian et al., 2011"
+    },
+    {
+      "gt_id": "gt-047",
+      "block_index": 34,
+      "sentence_index": 2,
+      "sentence": "More recently, continuous-flow processing and microreactor technology have also attracted considerable attention in sustainable organic synthesis owing to their enhanced heat and mass transfer, improved process safety, and scalability (Hessel et al., 2005; Plutschack et al., 2017).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B14"
+      ],
+      "expected_keys": [
+        "hessel2005"
+      ],
+      "original_display": "Hessel et al., 2005"
+    },
+    {
+      "gt_id": "gt-048",
+      "block_index": 34,
+      "sentence_index": 2,
+      "sentence": "More recently, continuous-flow processing and microreactor technology have also attracted considerable attention in sustainable organic synthesis owing to their enhanced heat and mass transfer, improved process safety, and scalability (Hessel et al., 2005; Plutschack et al., 2017).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B23"
+      ],
+      "expected_keys": [
+        "plutschack2017"
+      ],
+      "original_display": "Plutschack et al., 2017"
+    },
+    {
+      "gt_id": "gt-049",
+      "block_index": 47,
+      "sentence_index": 2,
+      "sentence": "The inclusion of a representative conventional homogeneous protocol (Organic Syntheses, 1922) provides a reference point against which the advantages and limitations of the alternative systems can be assessed.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [],
+      "expected_keys": [],
+      "original_display": "Organic Syntheses, 1922"
+    },
+    {
+      "gt_id": "gt-050",
+      "block_index": 48,
+      "sentence_index": 0,
+      "sentence": "As expected for Claisen–Schmidt condensations, atom economy is intrinsically high due to the stoichiometry of the condensation reaction itself (Trost, 1991; Yadav and Wagh, 2020).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B34"
+      ],
+      "expected_keys": [
+        "trost1991"
+      ],
+      "original_display": "Trost, 1991"
+    },
+    {
+      "gt_id": "gt-051",
+      "block_index": 48,
+      "sentence_index": 0,
+      "sentence": "As expected for Claisen–Schmidt condensations, atom economy is intrinsically high due to the stoichiometry of the condensation reaction itself (Trost, 1991; Yadav and Wagh, 2020).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B38"
+      ],
+      "expected_keys": [
+        "yadav2020"
+      ],
+      "original_display": "Yadav and Wagh, 2020"
+    },
+    {
+      "gt_id": "gt-052",
+      "block_index": 55,
+      "sentence_index": 1,
+      "sentence": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B17"
+      ],
+      "expected_keys": [
+        "lahyani2013"
+      ],
+      "original_display": "Lahyani et al., 2013"
+    },
+    {
+      "gt_id": "gt-053",
+      "block_index": 55,
+      "sentence_index": 1,
+      "sentence": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B35"
+      ],
+      "expected_keys": [
+        "turani2024"
+      ],
+      "original_display": "Turani et al., 2024"
+    },
+    {
+      "gt_id": "gt-054",
+      "block_index": 55,
+      "sentence_index": 1,
+      "sentence": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B32"
+      ],
+      "expected_keys": [
+        "tedesco2026"
+      ],
+      "original_display": "Tedesco et al., 2026"
+    },
+    {
+      "gt_id": "gt-055",
+      "block_index": 60,
+      "sentence_index": 1,
+      "sentence": "The solvent-free Amberlyst-15 system (Lahyani et al., 2013) combines excellent yield with catalyst reusability and similarly favorable material efficiency, although at relatively high catalyst loading.",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B17"
+      ],
+      "expected_keys": [
+        "lahyani2013"
+      ],
+      "original_display": "Lahyani et al., 2013"
+    },
+    {
+      "gt_id": "gt-056",
+      "block_index": 70,
+      "sentence_index": 0,
+      "sentence": "The conclusions drawn from the present comparative analysis are consistent with broader observations reported in recent reviews on the application of green chemistry metrics and sustainability assessment in synthetic organic synthesis (Kernaghan et al., 2024; Martínez et al., 2022).",
+      "item_index": 0,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B16"
+      ],
+      "expected_keys": [
+        "kernaghan2024"
+      ],
+      "original_display": "Kernaghan et al., 2024"
+    },
+    {
+      "gt_id": "gt-057",
+      "block_index": 70,
+      "sentence_index": 0,
+      "sentence": "The conclusions drawn from the present comparative analysis are consistent with broader observations reported in recent reviews on the application of green chemistry metrics and sustainability assessment in synthetic organic synthesis (Kernaghan et al., 2024; Martínez et al., 2022).",
+      "item_index": 1,
+      "state": "present",
+      "defect": null,
+      "expected_rids": [
+        "B18"
+      ],
+      "expected_keys": [
+        "martnez2022"
+      ],
+      "original_display": "Martínez et al., 2022"
+    }
+  ],
+  "counts": {
+    "present": 52,
+    "deleted": 5
+  },
+  "defects": {
+    "null": 48,
+    "deleted": 5,
+    "year_shifted": 1,
+    "ghost_author": 1,
+    "wrong_ref": 2
+  }
+}

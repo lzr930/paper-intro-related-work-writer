@@ -1,0 +1,59 @@
+# 工作流：从事实底稿到四小节草稿
+
+```
+intake → dedup → group → draft → bind → render → audit → assemble
+```
+
+## intake
+按文件名发现 `case.json`、manuscript、library；`case.json` 提供
+`style`（三选一）、`routes`（分组路由，可选）、`contributions`（可选）。
+退出码 2 = 缺输入，3 = 不可读。
+
+## dedup
+同 DOI 合并；题名 jaccard ≥0.85 且一方为预印本按 version 合并（保留两个 DOI）；
+同作者同年不同题**拒绝**合并并写依据（误合并不可逆，宁多一条）。
+
+## group
+- 显式路由：`case.routes` 的 `any_of` 正则逐条匹配题名+摘要（前 800 字），
+  **每条文献归入第一条命中的路由**——组不重叠，划分整个库；
+- 派生路由（无配置）：按题名共享 idf 词聚类，标签即共享词；
+- 未命中任何路由的记录进 `ungrouped`（warning 声明，不硬塞）。
+
+## draft
+每句只允许三种来源：
+1. **文献元数据**：`{label} ({year}) reported on {题名原文}. in {期刊}．`——
+   题名逐字保留，转述核验（idf 覆盖）因此有意义；
+2. **底稿局限性引句**：`The material states it directly: "…" src-…@s-e.`——
+   整句截断在词边界，locator 由审计重放核对；
+3. **case 贡献**：预绑定 evidence locator，逐条渲染。
+
+tag 规则：有引用或 locator → `sourced`；有 hedge 无引用 → `judgment`；
+断言词（demonstrates/novel/…）且无引用无 hedge → `needs_review` → **丢弃**。
+
+## bind
+- 作者-年份解析：精确 → 组作者 → ±1 年容差 → 消歧（覆盖分差 <0.05 判 ambiguous）；
+- **keyed 引用**：同姓同年重复、含空格/连字符的姓氏（Van Aken、Jimenez-Gonzalez）
+  直接 `\cite{raw_key}`——作者-年份串在这些场景必然猜配；
+- 编号：`cite.number` 从渲染顺序推导，编号是视图不是字段。
+
+## render
+三样式（styles.json 驱动）；markdown/html/docx 由同一份 plan 渲染；docx
+直写 OOXML（6 部件，zip 时间戳固定 1980-01-01 保证逐字节复现）。
+
+## audit（20 项，读渲染后文本）
+error 级：STANDS_NO_FILLER、STANDS_EVERY_CLAIM_BOUND（每段 marker 数 ≥
+sourced 句数）、GROUPED_MIN / DIMENSION_STATED / PARTITION、
+PARAPHRASE_SUPPORT（≥0.35）、GAP_MIN_QUOTES(≥2) / LOCATORS_RESOLVE /
+FROM_LIMITATIONS、CONTRIBUTION_LOCATORS_RESOLVE、NO_FABRICATED_RECORDS、
+MARKER_RESOLVES、NUMBERING_CONTIGUOUS、LIST_MATCHES_MARKERS、
+GROUP_HAS_SENTENCES。
+warning 级（声明式）：UNCITED_RECORD、PARAPHRASE_WEAK、UNGROUPED_RECORD、
+LIBRARY_SMALL、SECTION_MIN_SENTENCES。
+
+## 失败处理
+| 情况 | 行为 |
+|---|---|
+| 底稿无局限性陈述 | 空白节写免责声明，不编空白 |
+| case 无 contributions | 显式声明"不发明"，action=declined |
+| 文献库同姓同年冲突 | keyed 引用 |
+| 作者-年份无法解析 | 不猜；slot needs_review，uncertainty 记录 |
