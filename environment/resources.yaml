@@ -35,9 +35,6 @@ verify:
 package_check:
   command: python src/reproduce.py
   expect: "11/11 rows passed"         # 预算 / 语法 / 两次运行一致 / 示例一致 / docx
-trace:
-  command: python src/write_trace.py
-  writes: trace/trace.jsonl, results/run.log
 
 budget:
   requests: 64          # 平台限额

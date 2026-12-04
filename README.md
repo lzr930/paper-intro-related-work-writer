@@ -44,8 +44,8 @@ scripts/        citelib manuscript library dedup evidence groups draft cite matc
                 render introaudit run_all selfcheck baseline（纯标准库）
 assets/         styles.json（三样式的标记/作者/审计规则）
 examples/       demo-case：输入 + 13 个产物（--built-at 固定，可逐字节复现）
-src/            reproduce.py（包级体检）write_trace.py（真实运行 trace）
-references/     workflow / grouping / honesty / output-contract 专题说明
+src/            reproduce.py（包级体检）
+references/     workflow（含分组比较） / output-contract（含诚实性模型）
 environment/    resources.yaml（运行时契约）
 ```
 

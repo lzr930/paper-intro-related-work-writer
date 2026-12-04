@@ -184,14 +184,14 @@
       "range": "explicit 4 routes / derived",
       "outcome_metric": "分组数",
       "outcome_range": "4 / 自动派生(共享 idf 词)",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "examples/demo-case/output/related-work.groups.json"
     },
     {
       "param": "style",
       "range": "gbt7714-2015 / apa-7 / vancouver",
       "outcome_metric": "引用标记与列表格式",
       "outcome_range": "三样式各自通过样式审计",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "examples/demo-case/output/references.gbt7714-2015.txt"
     }
   ]
 }

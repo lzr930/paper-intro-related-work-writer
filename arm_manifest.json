@@ -187,9 +187,9 @@
   ],
   "trace": {
     "files": [
-      "trace/trace.jsonl"
+      "results/run.log"
     ],
-    "step_count": 21
+    "note": "run.log 为一次真实运行的日志（exit 0）；决策记录在 evidence-map 与 qa-report"
   },
   "characterization": {
     "path": "characterization.json"
@@ -232,7 +232,7 @@
     "modality_notes": {
       "skills": "scripts/ 16 模块 + assets/styles.json，纯标准库",
       "execution": "results/run.log 为一次真实运行，exit 0",
-      "trace": "trace/trace.jsonl 21 步，含 2 个 decision 步",
+      "trace": "决策与逐句绑定记录在 evidence-map.json 与 qa-report.json",
       "characterization": "characterization.json 按四个考察点给出对照值"
     }
   }
